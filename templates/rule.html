@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>{{ recommendation.metric }} · Grafana Adaptive Analyzer</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+  </head>
+  <body>
+    <div class="release-strip">
+      <span class="pulse-dot"></span>
+      Adaptive Metrics recommendations from {{ source_file.name }}
+    </div>
+
+    <header class="site-header">
+      <a class="brand" href="{{ back_url }}" aria-label="Back to overview">
+        <span class="brand-mark"></span>
+        <span>Grafana Adaptive Analyzer</span>
+      </a>
+      <nav class="top-nav" aria-label="Primary">
+        <a href="{{ back_url }}">Overview</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="detail-hero">
+        <a class="back-link" href="{{ back_url }}">Back to overview</a>
+        <span class="eyebrow">Recommendation detail</span>
+        <h1>{{ recommendation.metric }}</h1>
+        <div class="detail-hero-grid">
+          <div>
+            <span class="hero-stat-label">Active series saved</span>
+            <strong>{{ recommendation.series_saved|fmt_int }}</strong>
+          </div>
+          <div>
+            <span class="hero-stat-label">Before</span>
+            <strong>{{ recommendation.series_before|fmt_int }}</strong>
+          </div>
+          <div>
+            <span class="hero-stat-label">Recommended</span>
+            <strong>{{ recommendation.series_after|fmt_int }}</strong>
+          </div>
+          <div>
+            <span class="hero-stat-label">Reduction</span>
+            <strong>{{ recommendation.reduction_percent|fmt_percent }}</strong>
+          </div>
+        </div>
+      </section>
+
+      <section class="detail-layout">
+        <article class="detail-panel">
+          <div class="panel-heading">
+            <span class="eyebrow">Usage</span>
+            <h2>Compatibility</h2>
+          </div>
+          <div class="usage-grid">
+            <div>
+              <span>Alerting and recording rules</span>
+              <strong>{{ recommendation.usages_in_rules }}</strong>
+            </div>
+            <div>
+              <span>Dashboards</span>
+              <strong>{{ recommendation.usages_in_dashboards }}</strong>
+            </div>
+            <div>
+              <span>Queries</span>
+              <strong>{{ recommendation.usages_in_queries }}</strong>
+            </div>
+          </div>
+        </article>
+
+        <article class="detail-panel">
+          <div class="panel-heading">
+            <span class="eyebrow">Labels</span>
+            <h2>Drop labels</h2>
+          </div>
+          <div class="chip-cloud">
+            {% for label in recommendation.drop_labels %}
+              <span class="chip drop-chip">{{ label }}</span>
+            {% else %}
+              <span class="muted">No labels</span>
+            {% endfor %}
+          </div>
+        </article>
+
+        <article class="detail-panel">
+          <div class="panel-heading">
+            <span class="eyebrow">Labels</span>
+            <h2>Kept labels</h2>
+          </div>
+          <div class="chip-cloud">
+            {% for label in recommendation.kept_labels %}
+              <span class="chip keep-chip">{{ label }}</span>
+            {% else %}
+              <span class="muted">No labels</span>
+            {% endfor %}
+          </div>
+        </article>
+
+        <article class="detail-panel wide-panel">
+          <div class="panel-heading">
+            <span class="eyebrow">Recording rule preview</span>
+            <h2>Aggregations</h2>
+          </div>
+          {% if snippets %}
+            <div class="snippet-list">
+              {% for snippet in snippets %}
+                <div class="snippet">
+                  <span class="chip action-chip">{{ snippet.aggregation }}</span>
+                  <pre><code>record: {{ snippet.record }}
+expr: {{ snippet.expr }}</code></pre>
+                </div>
+              {% endfor %}
+            </div>
+          {% else %}
+            <span class="muted">No aggregations</span>
+          {% endif %}
+        </article>
+
+        <article class="detail-panel wide-panel">
+          <div class="panel-heading">
+            <span class="eyebrow">Source</span>
+            <h2>Raw recommendation</h2>
+          </div>
+          <pre class="json-block"><code>{{ recommendation.raw|tojson(indent=2) }}</code></pre>
+        </article>
+      </section>
+    </main>
+  </body>
+</html>

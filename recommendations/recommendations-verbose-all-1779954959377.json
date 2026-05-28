@@ -1,0 +1,5739 @@
+[
+  {
+    "metric": "db_client_connections_create_time_milliseconds_bucket",
+    "drop_labels": [
+      "instance",
+      "job"
+    ],
+    "aggregations": [
+      "sum:counter"
+    ],
+    "recommended_action": "add",
+    "usages_in_rules": 0,
+    "usages_in_queries": 0,
+    "usages_in_dashboards": 0,
+    "kept_labels": [
+      "__name__",
+      "cluster",
+      "k8s_cluster_name",
+      "le",
+      "pool_name"
+    ],
+    "total_series_after_aggregation": 16,
+    "total_series_before_aggregation": 144,
+    "raw_series_count": 144,
+    "current_series_count": 144,
+    "recommended_series_count": 16
+  },
+  {
+    "metric": "db_client_connections_use_time_milliseconds_bucket",
+    "drop_labels": [
+      "instance",
+      "job"
+    ],
+    "aggregations": [
+      "sum:counter"
+    ],
+    "recommended_action": "add",
+    "usages_in_rules": 0,
+    "usages_in_queries": 0,
+    "usages_in_dashboards": 0,
+    "kept_labels": [
+      "__name__",
+      "cluster",
+      "k8s_cluster_name",
+      "le",
+      "pool_name"
+    ],
+    "total_series_after_aggregation": 16,
+    "total_series_before_aggregation": 144,
+    "raw_series_count": 144,
+    "current_series_count": 144,
+    "recommended_series_count": 16
+  },
+  {
+    "metric": "db_client_connections_wait_time_milliseconds_bucket",
+    "drop_labels": [
+      "instance",
+      "job"
+    ],
+    "aggregations": [
+      "sum:counter"
+    ],
+    "recommended_action": "add",
+    "usages_in_rules": 0,
+    "usages_in_queries": 0,
+    "usages_in_dashboards": 0,
+    "kept_labels": [
+      "__name__",
+      "cluster",
+      "k8s_cluster_name",
+      "le",
+      "pool_name"
+    ],
+    "total_series_after_aggregation": 16,
+    "total_series_before_aggregation": 144,
+    "raw_series_count": 144,
+    "current_series_count": 144,
+    "recommended_series_count": 16
+  },
+  {
+    "metric": "jvm_gc_duration_seconds_bucket",
+    "drop_labels": [
+      "instance",
+      "job",
+      "jvm_gc_action",
+      "jvm_gc_name"
+    ],
+    "aggregations": [
+      "sum:counter"
+    ],
+    "recommended_action": "add",
+    "usages_in_rules": 0,
+    "usages_in_queries": 0,
+    "usages_in_dashboards": 0,
+    "kept_labels": [
+      "__name__",
+      "cluster",
+      "k8s_cluster_name",
+      "le"
+    ],
+    "total_series_after_aggregation": 5,
+    "total_series_before_aggregation": 100,
+    "raw_series_count": 100,
+    "current_series_count": 100,
+    "recommended_series_count": 5
+  },
+  {
+    "metric": "node_namespace_pod_container:container_memory_cache",
+    "drop_labels": [
+      "container",
+      "id",
+      "image",
+      "instance",
+      "name",
+      "namespace",
+      "node",
+      "pod"
+    ],
+    "aggregations": [
+      "count",
+      "sum"
+    ],
+    "recommended_action": "add",
+    "usages_in_rules": 0,
+    "usages_in_queries": 0,
+    "usages_in_dashboards": 1,
+    "kept_labels": [
+      "__name__",
+      "asserts_env",
+      "cluster",
+      "job",
+      "k8s_cluster_name",
+      "source"
+    ],
+    "total_series_after_aggregation": 2,
+    "total_series_before_aggregation": 74,
+    "raw_series_count": 74,
+    "current_series_count": 74,
+    "recommended_series_count": 2
+  },
+  {
+    "metric": "node_namespace_pod_container:container_memory_rss",
+    "drop_labels": [
+      "container",
+      "id",
+      "image",
+      "instance",
+      "name",
+      "namespace",
+      "node",
+      "pod"
+    ],
+    "aggregations": [
+      "count",
+      "sum"
+    ],
+    "recommended_action": "add",
+    "usages_in_rules": 0,
+    "usages_in_queries": 0,
+    "usages_in_dashboards": 1,
+    "kept_labels": [
+      "__name__",
+      "asserts_env",
+      "cluster",
+      "job",
+      "k8s_cluster_name",
+      "source"
+    ],
+    "total_series_after_aggregation": 2,
+    "total_series_before_aggregation": 74,
+    "raw_series_count": 74,
+    "current_series_count": 74,
+    "recommended_series_count": 2
+  },
+  {
+    "metric": "node_namespace_pod_container:container_memory_swap",
+    "drop_labels": [
+      "container",
+      "id",
+      "image",
+      "instance",
+      "name",
+      "namespace",
+      "node",
+      "pod"
+    ],
+    "aggregations": [
+      "count",
+      "sum"
+    ],
+    "recommended_action": "add",
+    "usages_in_rules": 0,
+    "usages_in_queries": 0,
+    "usages_in_dashboards": 1,
+    "kept_labels": [
+      "__name__",
+      "asserts_env",
+      "cluster",
+      "job",
+      "k8s_cluster_name",
+      "source"
+    ],
+    "total_series_after_aggregation": 2,
+    "total_series_before_aggregation": 74,
+    "raw_series_count": 74,
+    "current_series_count": 74,
+    "recommended_series_count": 2
+  },
+  {
+    "metric": "container_memory_usage_bytes",
+    "drop_labels": [
+      "container",
+      "id",
+      "image",
+      "instance",
+      "name",
+      "namespace",
+      "node",
+      "pod"
+    ],
+    "aggregations": [
+      "count",
+      "sum",
+      "sum:counter"
+    ],
+    "recommended_action": "add",
+    "usages_in_rules": 0,
+    "usages_in_queries": 0,
+    "usages_in_dashboards": 1,
+    "kept_labels": [
+      "__name__",
+      "asserts_env",
+      "cluster",
+      "job",
+      "k8s_cluster_name",
+      "source"
+    ],
+    "total_series_after_aggregation": 3,
+    "total_series_before_aggregation": 74,
+    "raw_series_count": 74,
+    "current_series_count": 74,
+    "recommended_series_count": 3
+  },
+  {
+    "metric": "node_namespace_pod_container:container_cpu_usage_seconds_total:sum_irate",
+    "drop_labels": [
+      "container",
+      "namespace",
+      "node",
+      "pod"
+    ],
+    "aggregations": [
+      "count",
+      "sum"
+    ],
+    "recommended_action": "add",
+    "usages_in_rules": 0,
+    "usages_in_queries": 0,
+    "usages_in_dashboards": 1,
+    "kept_labels": [
+      "__name__",
+      "asserts_env",
+      "cluster"
+    ],
+    "total_series_after_aggregation": 2,
+    "total_series_before_aggregation": 73,
+    "raw_series_count": 73,
+    "current_series_count": 73,
+    "recommended_series_count": 2
+  },
+  {
+    "metric": "jvm_memory_limit_bytes",
+    "drop_labels": [
+      "instance",
+      "job",
+      "jvm_memory_pool_name",
+      "jvm_memory_type"
+    ],
+    "aggregations": [
+      "count",
+      "sum",
+      "sum:counter"
+    ],
+    "recommended_action": "add",
+    "usages_in_rules": 0,
+    "usages_in_queries": 0,
+    "usages_in_dashboards": 1,
+    "kept_labels": [
+      "__name__",
+      "cluster",
+      "k8s_cluster_name"
+    ],
+    "total_series_after_aggregation": 3,
+    "total_series_before_aggregation": 70,
+    "raw_series_count": 70,
+    "current_series_count": 70,
+    "recommended_series_count": 3
+  },
+  {
+    "metric": "http_server_duration_milliseconds_bucket",
+    "drop_labels": [
+      "http_method",
+      "http_server_name",
+      "http_status_code",
+      "http_target"
+    ],
+    "aggregations": [
+      "sum:counter"
+    ],
+    "recommended_action": "add",
+    "usages_in_rules": 0,
+    "usages_in_queries": 0,
+    "usages_in_dashboards": 0,
+    "kept_labels": [
+      "__name__",
+      "asserts_env",
+      "cluster",
+      "http_flavor",
+      "http_host",
+      "http_scheme",
+      "job",
+      "k8s_cluster_name",
+      "le",
+      "net_host_port"
+    ],
+    "total_series_after_aggregation": 16,
+    "total_series_before_aggregation": 80,
+    "raw_series_count": 80,
+    "current_series_count": 80,
+    "recommended_series_count": 16
+  },
+  {
+    "metric": "http_server_response_size_bytes_bucket",
+    "drop_labels": [
+      "http_method",
+      "http_server_name",
+      "http_status_code",
+      "http_target"
+    ],
+    "aggregations": [
+      "sum:counter"
+    ],
+    "recommended_action": "add",
+    "usages_in_rules": 0,
+    "usages_in_queries": 0,
+    "usages_in_dashboards": 0,
+    "kept_labels": [
+      "__name__",
+      "asserts_env",
+      "cluster",
+      "http_flavor",
+      "http_host",
+      "http_scheme",
+      "job",
+      "k8s_cluster_name",
+      "le",
+      "net_host_port"
+    ],
+    "total_series_after_aggregation": 16,
+    "total_series_before_aggregation": 80,
+    "raw_series_count": 80,
+    "current_series_count": 80,
+    "recommended_series_count": 16
+  },
+  {
+    "metric": "http_server_request_duration_seconds_sum",
+    "drop_labels": [
+      "asserts_request_context",
+      "error_type",
+      "http_request_method",
+      "http_response_status_code",
+      "http_route",
+      "instance",
+      "job"
+    ],
+    "aggregations": [
+      "sum:counter"
+    ],
+    "recommended_action": "add",
+    "usages_in_rules": 0,
+    "usages_in_queries": 0,
+    "usages_in_dashboards": 0,
+    "kept_labels": [
+      "__name__",
+      "asserts_env",
+      "asserts_metric_latency",
+      "asserts_request_type",
+      "asserts_source",
+      "cluster",
+      "k8s_cluster_name",
+      "network_protocol_version",
+      "url_scheme"
+    ],
+    "total_series_after_aggregation": 1,
+    "total_series_before_aggregation": 61,
+    "raw_series_count": 61,
+    "current_series_count": 61,
+    "recommended_series_count": 1
+  },
+  {
+    "metric": "jvm_thread_count",
+    "drop_labels": [
+      "instance",
+      "job",
+      "jvm_thread_daemon",
+      "jvm_thread_state"
+    ],
+    "aggregations": [
+      "count",
+      "sum",
+      "sum:counter"
+    ],
+    "recommended_action": "add",
+    "usages_in_rules": 0,
+    "usages_in_queries": 0,
+    "usages_in_dashboards": 1,
+    "kept_labels": [
+      "__name__",
+      "cluster",
+      "k8s_cluster_name"
+    ],
+    "total_series_after_aggregation": 3,
+    "total_series_before_aggregation": 59,
+    "raw_series_count": 59,
+    "current_series_count": 59,
+    "recommended_series_count": 3
+  },
+  {
+    "metric": "asserts:kpi:resource:rate5m",
+    "drop_labels": [
+      "asserts_entity_type",
+      "asserts_resource_type",
+      "instance",
+      "namespace",
+      "pod",
+      "workload"
+    ],
+    "aggregations": [
+      "count",
+      "sum"
+    ],
+    "recommended_action": "add",
+    "usages_in_rules": 0,
+    "usages_in_queries": 0,
+    "usages_in_dashboards": 2,
+    "kept_labels": [
+      "__name__",
+      "asserts_env",
+      "job"
+    ],
+    "total_series_after_aggregation": 4,
+    "total_series_before_aggregation": 58,
+    "raw_series_count": 58,
+    "current_series_count": 58,
+    "recommended_series_count": 4
+  },
+  {
+    "metric": "kubelet_pod_start_duration_seconds_bucket",
+    "drop_labels": [
+      "instance",
+      "node"
+    ],
+    "aggregations": [
+      "sum:counter"
+    ],
+    "recommended_action": "add",
+    "usages_in_rules": 0,
+    "usages_in_queries": 0,
+    "usages_in_dashboards": 1,
+    "kept_labels": [
+      "__name__",
+      "asserts_env",
+      "cluster",
+      "job",
+      "k8s_cluster_name",
+      "le",
+      "source"
+    ],
+    "total_series_after_aggregation": 26,
+    "total_series_before_aggregation": 78,
+    "raw_series_count": 78,
+    "current_series_count": 78,
+    "recommended_series_count": 26
+  },
+  {
+    "metric": "gen_ai_client_token_usage_bucket",
+    "drop_labels": [
+      "gen_ai_request_model",
+      "gen_ai_token_type"
+    ],
+    "aggregations": [
+      "sum:counter"
+    ],
+    "recommended_action": "add",
+    "usages_in_rules": 0,
+    "usages_in_queries": 0,
+    "usages_in_dashboards": 0,
+    "kept_labels": [
+      "__name__",
+      "cluster",
+      "gen_ai_agent_name",
+      "gen_ai_operation_name",
+      "gen_ai_provider_name",
+      "job",
+      "k8s_cluster_name",
+      "le"
+    ],
+    "total_series_after_aggregation": 15,
+    "total_series_before_aggregation": 60,
+    "raw_series_count": 60,
+    "current_series_count": 60,
+    "recommended_series_count": 15
+  },
+  {
+    "metric": "kafka_consumer_incoming_byte_total",
+    "drop_labels": [
+      "client_id",
+      "instance",
+      "job",
+      "node_id"
+    ],
+    "aggregations": [
+      "sum:counter"
+    ],
+    "recommended_action": "add",
+    "usages_in_rules": 0,
+    "usages_in_queries": 0,
+    "usages_in_dashboards": 0,
+    "kept_labels": [
+      "__name__",
+      "cluster",
+      "k8s_cluster_name"
+    ],
+    "total_series_after_aggregation": 1,
+    "total_series_before_aggregation": 45,
+    "raw_series_count": 45,
+    "current_series_count": 45,
+    "recommended_series_count": 1
+  },
+  {
+    "metric": "kafka_consumer_outgoing_byte_total",
+    "drop_labels": [
+      "client_id",
+      "instance",
+      "job",
+      "node_id"
+    ],
+    "aggregations": [
+      "sum:counter"
+    ],
+    "recommended_action": "add",
+    "usages_in_rules": 0,
+    "usages_in_queries": 0,
+    "usages_in_dashboards": 0,
+    "kept_labels": [
+      "__name__",
+      "cluster",
+      "k8s_cluster_name"
+    ],
+    "total_series_after_aggregation": 1,
+    "total_series_before_aggregation": 45,
+    "raw_series_count": 45,
+    "current_series_count": 45,
+    "recommended_series_count": 1
+  },
+  {
+    "metric": "kafka_consumer_response_total",
+    "drop_labels": [
+      "client_id",
+      "instance",
+      "job",
+      "node_id"
+    ],
+    "aggregations": [
+      "sum:counter"
+    ],
+    "recommended_action": "add",
+    "usages_in_rules": 0,
+    "usages_in_queries": 0,
+    "usages_in_dashboards": 0,
+    "kept_labels": [
+      "__name__",
+      "cluster",
+      "k8s_cluster_name"
+    ],
+    "total_series_after_aggregation": 1,
+    "total_series_before_aggregation": 45,
+    "raw_series_count": 45,
+    "current_series_count": 45,
+    "recommended_series_count": 1
+  },
+  {
+    "metric": "kube_pod_restart_policy",
+    "drop_labels": [
+      "namespace",
+      "pod",
+      "uid"
+    ],
+    "aggregations": [
+      "count",
+      "sum",
+      "sum:counter"
+    ],
+    "recommended_action": "add",
+    "usages_in_rules": 0,
+    "usages_in_queries": 0,
+    "usages_in_dashboards": 1,
+    "kept_labels": [
+      "__name__",
+      "asserts_env",
+      "cluster",
+      "instance",
+      "job",
+      "k8s_cluster_name",
+      "source",
+      "type"
+    ],
+    "total_series_after_aggregation": 3,
+    "total_series_before_aggregation": 47,
+    "raw_series_count": 47,
+    "current_series_count": 47,
+    "recommended_series_count": 3
+  },
+  {
+    "metric": "kafka_consumer_incoming_byte_rate",
+    "drop_labels": [
+      "client_id",
+      "instance",
+      "job",
+      "node_id"
+    ],
+    "aggregations": [
+      "count",
+      "sum",
+      "sum:counter"
+    ],
+    "recommended_action": "add",
+    "usages_in_rules": 0,
+    "usages_in_queries": 0,
+    "usages_in_dashboards": 0,
+    "kept_labels": [
+      "__name__",
+      "cluster",
+      "k8s_cluster_name"
+    ],
+    "total_series_after_aggregation": 3,
+    "total_series_before_aggregation": 45,
+    "raw_series_count": 45,
+    "current_series_count": 45,
+    "recommended_series_count": 3
+  },
+  {
+    "metric": "kafka_consumer_outgoing_byte_rate",
+    "drop_labels": [
+      "client_id",
+      "instance",
+      "job",
+      "node_id"
+    ],
+    "aggregations": [
+      "count",
+      "sum",
+      "sum:counter"
+    ],
+    "recommended_action": "add",
+    "usages_in_rules": 0,
+    "usages_in_queries": 0,
+    "usages_in_dashboards": 0,
+    "kept_labels": [
+      "__name__",
+      "cluster",
+      "k8s_cluster_name"
+    ],
+    "total_series_after_aggregation": 3,
+    "total_series_before_aggregation": 45,
+    "raw_series_count": 45,
+    "current_series_count": 45,
+    "recommended_series_count": 3
+  },
+  {
+    "metric": "kafka_consumer_request_rate",
+    "drop_labels": [
+      "client_id",
+      "instance",
+      "job",
+      "node_id"
+    ],
+    "aggregations": [
+      "count",
+      "sum",
+      "sum:counter"
+    ],
+    "recommended_action": "add",
+    "usages_in_rules": 0,
+    "usages_in_queries": 0,
+    "usages_in_dashboards": 0,
+    "kept_labels": [
+      "__name__",
+      "cluster",
+      "k8s_cluster_name"
+    ],
+    "total_series_after_aggregation": 3,
+    "total_series_before_aggregation": 45,
+    "raw_series_count": 45,
+    "current_series_count": 45,
+    "recommended_series_count": 3
+  },
+  {
+    "metric": "kafka_consumer_response_rate",
+    "drop_labels": [
+      "client_id",
+      "instance",
+      "job",
+      "node_id"
+    ],
+    "aggregations": [
+      "count",
+      "sum",
+      "sum:counter"
+    ],
+    "recommended_action": "add",
+    "usages_in_rules": 0,
+    "usages_in_queries": 0,
+    "usages_in_dashboards": 0,
+    "kept_labels": [
+      "__name__",
+      "cluster",
+      "k8s_cluster_name"
+    ],
+    "total_series_after_aggregation": 3,
+    "total_series_before_aggregation": 45,
+    "raw_series_count": 45,
+    "current_series_count": 45,
+    "recommended_series_count": 3
+  },
+  {
+    "metric": "http_client_request_duration_seconds_sum",
+    "drop_labels": [
+      "error_type",
+      "http_request_method",
+      "http_response_status_code",
+      "instance",
+      "job",
+      "network_protocol_version",
+      "server_address",
+      "server_port"
+    ],
+    "aggregations": [
+      "sum:counter"
+    ],
+    "recommended_action": "add",
+    "usages_in_rules": 0,
+    "usages_in_queries": 0,
+    "usages_in_dashboards": 0,
+    "kept_labels": [
+      "__name__",
+      "asserts_env",
+      "asserts_metric_latency",
+      "asserts_request_type",
+      "asserts_source",
+      "cluster",
+      "k8s_cluster_name"
+    ],
+    "total_series_after_aggregation": 1,
+    "total_series_before_aggregation": 42,
+    "raw_series_count": 42,
+    "current_series_count": 42,
+    "recommended_series_count": 1
+  },
+  {
+    "metric": "kafka_consumer_request_total",
+    "drop_labels": [
+      "instance",
+      "node_id"
+    ],
+    "aggregations": [
+      "sum:counter"
+    ],
+    "recommended_action": "add",
+    "usages_in_rules": 0,
+    "usages_in_queries": 0,
+    "usages_in_dashboards": 3,
+    "kept_labels": [
+      "__name__",
+      "asserts_env",
+      "asserts_site",
+      "client_id",
+      "cluster",
+      "job",
+      "k8s_cluster_name",
+      "namespace",
+      "service"
+    ],
+    "total_series_after_aggregation": 9,
+    "total_series_before_aggregation": 45,
+    "raw_series_count": 45,
+    "current_series_count": 45,
+    "recommended_series_count": 9
+  },
+  {
+    "metric": "http_server_request_size_bytes_bucket",
+    "drop_labels": [
+      "http_status_code"
+    ],
+    "aggregations": [
+      "sum:counter"
+    ],
+    "recommended_action": "add",
+    "usages_in_rules": 0,
+    "usages_in_queries": 0,
+    "usages_in_dashboards": 0,
+    "kept_labels": [
+      "__name__",
+      "asserts_env",
+      "cluster",
+      "http_flavor",
+      "http_host",
+      "http_method",
+      "http_scheme",
+      "http_server_name",
+      "http_target",
+      "job",
+      "k8s_cluster_name",
+      "le",
+      "net_host_port"
+    ],
+    "total_series_after_aggregation": 16,
+    "total_series_before_aggregation": 48,
+    "raw_series_count": 48,
+    "current_series_count": 48,
+    "recommended_series_count": 16
+  },
+  {
+    "metric": "gen_ai_client_operation_duration_seconds_bucket",
+    "drop_labels": [
+      "error_category",
+      "error_type"
+    ],
+    "aggregations": [
+      "sum:counter"
+    ],
+    "recommended_action": "add",
+    "usages_in_rules": 0,
+    "usages_in_queries": 3325,
+    "usages_in_dashboards": 0,
+    "kept_labels": [
+      "__name__",
+      "cluster",
+      "gen_ai_agent_name",
+      "gen_ai_operation_name",
+      "gen_ai_provider_name",
+      "gen_ai_request_model",
+      "gen_ai_tool_name",
+      "job",
+      "k8s_cluster_name",
+      "le"
+    ],
+    "total_series_after_aggregation": 135,
+    "total_series_before_aggregation": 165,
+    "raw_series_count": 165,
+    "current_series_count": 165,
+    "recommended_series_count": 135
+  },
+  {
+    "metric": "asserts:kpi:latency:count:rate5m",
+    "drop_labels": [
+      "asserts_env",
+      "instance",
+      "job",
+      "namespace",
+      "service"
+    ],
+    "aggregations": [
+      "count",
+      "sum"
+    ],
+    "recommended_action": "add",
+    "usages_in_rules": 0,
+    "usages_in_queries": 0,
+    "usages_in_dashboards": 1,
+    "kept_labels": [
+      "__name__"
+    ],
+    "total_series_after_aggregation": 2,
+    "total_series_before_aggregation": 30,
+    "raw_series_count": 30,
+    "current_series_count": 30,
+    "recommended_series_count": 2
+  },
+  {
+    "metric": "asserts:kpi:latency:total:rate5m",
+    "drop_labels": [
+      "asserts_env",
+      "instance",
+      "job",
+      "namespace",
+      "service"
+    ],
+    "aggregations": [
+      "count",
+      "sum"
+    ],
+    "recommended_action": "add",
+    "usages_in_rules": 0,
+    "usages_in_queries": 0,
+    "usages_in_dashboards": 1,
+    "kept_labels": [
+      "__name__"
+    ],
+    "total_series_after_aggregation": 2,
+    "total_series_before_aggregation": 30,
+    "raw_series_count": 30,
+    "current_series_count": 30,
+    "recommended_series_count": 2
+  },
+  {
+    "metric": "jvm_memory_used_after_last_gc_bytes",
+    "drop_labels": [
+      "instance",
+      "job",
+      "jvm_memory_pool_name"
+    ],
+    "aggregations": [
+      "count",
+      "sum",
+      "sum:counter"
+    ],
+    "recommended_action": "add",
+    "usages_in_rules": 0,
+    "usages_in_queries": 0,
+    "usages_in_dashboards": 0,
+    "kept_labels": [
+      "__name__",
+      "cluster",
+      "jvm_memory_type",
+      "k8s_cluster_name"
+    ],
+    "total_series_after_aggregation": 3,
+    "total_series_before_aggregation": 30,
+    "raw_series_count": 30,
+    "current_series_count": 30,
+    "recommended_series_count": 3
+  },
+  {
+    "metric": "asserts:pod:count",
+    "drop_labels": [
+      "namespace",
+      "workload",
+      "workload_type"
+    ],
+    "aggregations": [
+      "count",
+      "sum"
+    ],
+    "recommended_action": "add",
+    "usages_in_rules": 0,
+    "usages_in_queries": 0,
+    "usages_in_dashboards": 1,
+    "kept_labels": [
+      "__name__",
+      "asserts_env"
+    ],
+    "total_series_after_aggregation": 2,
+    "total_series_before_aggregation": 26,
+    "raw_series_count": 26,
+    "current_series_count": 26,
+    "recommended_series_count": 2
+  },
+  {
+    "metric": "kafka_consumer_records_lag",
+    "drop_labels": [
+      "client_id",
+      "instance",
+      "job",
+      "partition",
+      "topic"
+    ],
+    "aggregations": [
+      "count",
+      "sum",
+      "sum:counter"
+    ],
+    "recommended_action": "add",
+    "usages_in_rules": 0,
+    "usages_in_queries": 0,
+    "usages_in_dashboards": 0,
+    "kept_labels": [
+      "__name__",
+      "cluster",
+      "k8s_cluster_name"
+    ],
+    "total_series_after_aggregation": 3,
+    "total_series_before_aggregation": 27,
+    "raw_series_count": 27,
+    "current_series_count": 27,
+    "recommended_series_count": 3
+  },
+  {
+    "metric": "kafka_consumer_records_lead",
+    "drop_labels": [
+      "client_id",
+      "instance",
+      "job",
+      "partition",
+      "topic"
+    ],
+    "aggregations": [
+      "count",
+      "sum",
+      "sum:counter"
+    ],
+    "recommended_action": "add",
+    "usages_in_rules": 0,
+    "usages_in_queries": 0,
+    "usages_in_dashboards": 0,
+    "kept_labels": [
+      "__name__",
+      "cluster",
+      "k8s_cluster_name"
+    ],
+    "total_series_after_aggregation": 3,
+    "total_series_before_aggregation": 27,
+    "raw_series_count": 27,
+    "current_series_count": 27,
+    "recommended_series_count": 3
+  },
+  {
+    "metric": "volume_manager_total_volumes",
+    "drop_labels": [
+      "node",
+      "plugin_name"
+    ],
+    "aggregations": [
+      "sum"
+    ],
+    "recommended_action": "add",
+    "usages_in_rules": 0,
+    "usages_in_queries": 0,
+    "usages_in_dashboards": 3,
+    "kept_labels": [
+      "__name__",
+      "asserts_env",
+      "asserts_site",
+      "cluster",
+      "instance",
+      "job",
+      "k8s_cluster_name",
+      "namespace",
+      "service",
+      "source",
+      "state"
+    ],
+    "total_series_after_aggregation": 6,
+    "total_series_before_aggregation": 28,
+    "raw_series_count": 28,
+    "current_series_count": 28,
+    "recommended_series_count": 6
+  },
+  {
+    "metric": "kafka_consumer_request_size_avg",
+    "drop_labels": [
+      "client_id",
+      "instance",
+      "job",
+      "node_id"
+    ],
+    "aggregations": [
+      "count",
+      "sum",
+      "sum:counter"
+    ],
+    "recommended_action": "add",
+    "usages_in_rules": 0,
+    "usages_in_queries": 0,
+    "usages_in_dashboards": 0,
+    "kept_labels": [
+      "__name__",
+      "cluster",
+      "k8s_cluster_name"
+    ],
+    "total_series_after_aggregation": 3,
+    "total_series_before_aggregation": 24,
+    "raw_series_count": 24,
+    "current_series_count": 24,
+    "recommended_series_count": 3
+  },
+  {
+    "metric": "kafka_consumer_request_size_max",
+    "drop_labels": [
+      "client_id",
+      "instance",
+      "job",
+      "node_id"
+    ],
+    "aggregations": [
+      "count",
+      "sum",
+      "sum:counter"
+    ],
+    "recommended_action": "add",
+    "usages_in_rules": 0,
+    "usages_in_queries": 0,
+    "usages_in_dashboards": 0,
+    "kept_labels": [
+      "__name__",
+      "cluster",
+      "k8s_cluster_name"
+    ],
+    "total_series_after_aggregation": 3,
+    "total_series_before_aggregation": 24,
+    "raw_series_count": 24,
+    "current_series_count": 24,
+    "recommended_series_count": 3
+  },
+  {
+    "metric": "jvm_gc_duration_seconds_count",
+    "drop_labels": [
+      "instance",
+      "job",
+      "jvm_gc_action",
+      "jvm_gc_name"
+    ],
+    "aggregations": [
+      "sum:counter"
+    ],
+    "recommended_action": "add",
+    "usages_in_rules": 0,
+    "usages_in_queries": 0,
+    "usages_in_dashboards": 0,
+    "kept_labels": [
+      "__name__",
+      "cluster",
+      "k8s_cluster_name"
+    ],
+    "total_series_after_aggregation": 1,
+    "total_series_before_aggregation": 20,
+    "raw_series_count": 20,
+    "current_series_count": 20,
+    "recommended_series_count": 1
+  },
+  {
+    "metric": "jvm_gc_duration_seconds_sum",
+    "drop_labels": [
+      "instance",
+      "job",
+      "jvm_gc_action",
+      "jvm_gc_name"
+    ],
+    "aggregations": [
+      "sum:counter"
+    ],
+    "recommended_action": "add",
+    "usages_in_rules": 0,
+    "usages_in_queries": 0,
+    "usages_in_dashboards": 1,
+    "kept_labels": [
+      "__name__",
+      "cluster",
+      "k8s_cluster_name"
+    ],
+    "total_series_after_aggregation": 1,
+    "total_series_before_aggregation": 20,
+    "raw_series_count": 20,
+    "current_series_count": 20,
+    "recommended_series_count": 1
+  },
+  {
+    "metric": "gen_ai_server_time_to_first_token_seconds_bucket",
+    "drop_labels": [
+      "gen_ai_request_model",
+      "gen_ai_response_model"
+    ],
+    "aggregations": [
+      "sum:counter"
+    ],
+    "recommended_action": "add",
+    "usages_in_rules": 0,
+    "usages_in_queries": 0,
+    "usages_in_dashboards": 0,
+    "kept_labels": [
+      "__name__",
+      "cluster",
+      "gen_ai_operation_name",
+      "gen_ai_provider_name",
+      "job",
+      "k8s_cluster_name",
+      "le",
+      "server_address",
+      "server_port"
+    ],
+    "total_series_after_aggregation": 17,
+    "total_series_before_aggregation": 34,
+    "raw_series_count": 34,
+    "current_series_count": 34,
+    "recommended_series_count": 17
+  },
+  {
+    "metric": "gen_ai_client_tool_calls_per_operation_count_bucket",
+    "drop_labels": [
+      "gen_ai_request_model"
+    ],
+    "aggregations": [
+      "sum:counter"
+    ],
+    "recommended_action": "add",
+    "usages_in_rules": 0,
+    "usages_in_queries": 0,
+    "usages_in_dashboards": 0,
+    "kept_labels": [
+      "__name__",
+      "cluster",
+      "gen_ai_agent_name",
+      "gen_ai_provider_name",
+      "job",
+      "k8s_cluster_name",
+      "le"
+    ],
+    "total_series_after_aggregation": 16,
+    "total_series_before_aggregation": 32,
+    "raw_series_count": 32,
+    "current_series_count": 32,
+    "recommended_series_count": 16
+  },
+  {
+    "metric": "http_client_duration_milliseconds_bucket",
+    "drop_labels": [
+      "http_method",
+      "http_scheme"
+    ],
+    "aggregations": [
+      "sum:counter"
+    ],
+    "recommended_action": "add",
+    "usages_in_rules": 0,
+    "usages_in_queries": 0,
+    "usages_in_dashboards": 0,
+    "kept_labels": [
+      "__name__",
+      "asserts_env",
+      "cluster",
+      "http_status_code",
+      "job",
+      "k8s_cluster_name",
+      "le"
+    ],
+    "total_series_after_aggregation": 16,
+    "total_series_before_aggregation": 32,
+    "raw_series_count": 32,
+    "current_series_count": 32,
+    "recommended_series_count": 16
+  },
+  {
+    "metric": "kube_configmap_info",
+    "drop_labels": [
+      "configmap",
+      "namespace"
+    ],
+    "aggregations": [
+      "count",
+      "sum",
+      "sum:counter"
+    ],
+    "recommended_action": "add",
+    "usages_in_rules": 0,
+    "usages_in_queries": 0,
+    "usages_in_dashboards": 1,
+    "kept_labels": [
+      "__name__",
+      "asserts_env",
+      "cluster",
+      "instance",
+      "job",
+      "k8s_cluster_name",
+      "source"
+    ],
+    "total_series_after_aggregation": 3,
+    "total_series_before_aggregation": 19,
+    "raw_series_count": 19,
+    "current_series_count": 19,
+    "recommended_series_count": 3
+  },
+  {
+    "metric": "db_client_connections_usage",
+    "drop_labels": [
+      "instance",
+      "job",
+      "state"
+    ],
+    "aggregations": [
+      "count",
+      "sum",
+      "sum:counter"
+    ],
+    "recommended_action": "add",
+    "usages_in_rules": 0,
+    "usages_in_queries": 0,
+    "usages_in_dashboards": 0,
+    "kept_labels": [
+      "__name__",
+      "cluster",
+      "k8s_cluster_name",
+      "pool_name"
+    ],
+    "total_series_after_aggregation": 3,
+    "total_series_before_aggregation": 18,
+    "raw_series_count": 18,
+    "current_series_count": 18,
+    "recommended_series_count": 3
+  },
+  {
+    "metric": "aws_kafka_bytes_out_per_sec_average",
+    "drop_labels": [
+      "dimension_Broker_ID",
+      "dimension_Topic"
+    ],
+    "aggregations": [
+      "count",
+      "sum"
+    ],
+    "recommended_action": "add",
+    "usages_in_rules": 0,
+    "usages_in_queries": 16,
+    "usages_in_dashboards": 1,
+    "kept_labels": [
+      "__name__",
+      "account_id",
+      "dimension_Cluster_Name",
+      "job",
+      "name",
+      "region",
+      "scrape_job",
+      "tag_Owner"
+    ],
+    "total_series_after_aggregation": 2,
+    "total_series_before_aggregation": 16,
+    "raw_series_count": 16,
+    "current_series_count": 16,
+    "recommended_series_count": 2
+  },
+  {
+    "metric": "node_cpu_guest_seconds_total",
+    "drop_labels": [
+      "cpu",
+      "instance",
+      "mode",
+      "pod"
+    ],
+    "aggregations": [
+      "sum:counter"
+    ],
+    "recommended_action": "add",
+    "usages_in_rules": 0,
+    "usages_in_queries": 0,
+    "usages_in_dashboards": 1,
+    "kept_labels": [
+      "__name__",
+      "app",
+      "asserts_env",
+      "cluster",
+      "component",
+      "container",
+      "job",
+      "k8s_cluster_name",
+      "namespace",
+      "source",
+      "workload"
+    ],
+    "total_series_after_aggregation": 1,
+    "total_series_before_aggregation": 12,
+    "raw_series_count": 12,
+    "current_series_count": 12,
+    "recommended_series_count": 1
+  },
+  {
+    "metric": "jvm_class_unloaded_total",
+    "drop_labels": [
+      "instance",
+      "job"
+    ],
+    "aggregations": [
+      "sum:counter"
+    ],
+    "recommended_action": "add",
+    "usages_in_rules": 0,
+    "usages_in_queries": 0,
+    "usages_in_dashboards": 0,
+    "kept_labels": [
+      "__name__",
+      "cluster",
+      "k8s_cluster_name"
+    ],
+    "total_series_after_aggregation": 1,
+    "total_series_before_aggregation": 10,
+    "raw_series_count": 10,
+    "current_series_count": 10,
+    "recommended_series_count": 1
+  },
+  {
+    "metric": "jvm_cpu_time_seconds_total",
+    "drop_labels": [
+      "instance",
+      "job"
+    ],
+    "aggregations": [
+      "sum:counter"
+    ],
+    "recommended_action": "add",
+    "usages_in_rules": 0,
+    "usages_in_queries": 0,
+    "usages_in_dashboards": 0,
+    "kept_labels": [
+      "__name__",
+      "cluster",
+      "k8s_cluster_name"
+    ],
+    "total_series_after_aggregation": 1,
+    "total_series_before_aggregation": 10,
+    "raw_series_count": 10,
+    "current_series_count": 10,
+    "recommended_series_count": 1
+  },
+  {
+    "metric": "otlp_exporter_exported_total",
+    "drop_labels": [
+      "instance",
+      "job"
+    ],
+    "aggregations": [
+      "sum:counter"
+    ],
+    "recommended_action": "add",
+    "usages_in_rules": 0,
+    "usages_in_queries": 0,
+    "usages_in_dashboards": 0,
+    "kept_labels": [
+      "__name__",
+      "cluster",
+      "k8s_cluster_name",
+      "success",
+      "type"
+    ],
+    "total_series_after_aggregation": 1,
+    "total_series_before_aggregation": 10,
+    "raw_series_count": 10,
+    "current_series_count": 10,
+    "recommended_series_count": 1
+  },
+  {
+    "metric": "otlp_exporter_seen_total",
+    "drop_labels": [
+      "instance",
+      "job"
+    ],
+    "aggregations": [
+      "sum:counter"
+    ],
+    "recommended_action": "add",
+    "usages_in_rules": 0,
+    "usages_in_queries": 0,
+    "usages_in_dashboards": 0,
+    "kept_labels": [
+      "__name__",
+      "cluster",
+      "k8s_cluster_name",
+      "type"
+    ],
+    "total_series_after_aggregation": 1,
+    "total_series_before_aggregation": 10,
+    "raw_series_count": 10,
+    "current_series_count": 10,
+    "recommended_series_count": 1
+  },
+  {
+    "metric": "processedSpans_total",
+    "drop_labels": [
+      "instance",
+      "job"
+    ],
+    "aggregations": [
+      "sum:counter"
+    ],
+    "recommended_action": "add",
+    "usages_in_rules": 0,
+    "usages_in_queries": 0,
+    "usages_in_dashboards": 0,
+    "kept_labels": [
+      "__name__",
+      "cluster",
+      "dropped",
+      "k8s_cluster_name",
+      "processorType"
+    ],
+    "total_series_after_aggregation": 1,
+    "total_series_before_aggregation": 10,
+    "raw_series_count": 10,
+    "current_series_count": 10,
+    "recommended_series_count": 1
+  },
+  {
+    "metric": "asserts:vendor:scrape",
+    "drop_labels": [
+      "vendor_name"
+    ],
+    "aggregations": [
+      "count",
+      "sum"
+    ],
+    "recommended_action": "add",
+    "usages_in_rules": 0,
+    "usages_in_queries": 0,
+    "usages_in_dashboards": 1,
+    "kept_labels": [
+      "__name__"
+    ],
+    "total_series_after_aggregation": 2,
+    "total_series_before_aggregation": 10,
+    "raw_series_count": 10,
+    "current_series_count": 10,
+    "recommended_series_count": 2
+  },
+  {
+    "metric": "db_client_connections_create_time_milliseconds_count",
+    "drop_labels": [
+      "instance",
+      "job"
+    ],
+    "aggregations": [
+      "sum:counter"
+    ],
+    "recommended_action": "add",
+    "usages_in_rules": 0,
+    "usages_in_queries": 0,
+    "usages_in_dashboards": 0,
+    "kept_labels": [
+      "__name__",
+      "cluster",
+      "k8s_cluster_name",
+      "pool_name"
+    ],
+    "total_series_after_aggregation": 1,
+    "total_series_before_aggregation": 9,
+    "raw_series_count": 9,
+    "current_series_count": 9,
+    "recommended_series_count": 1
+  },
+  {
+    "metric": "db_client_connections_create_time_milliseconds_sum",
+    "drop_labels": [
+      "instance",
+      "job"
+    ],
+    "aggregations": [
+      "sum:counter"
+    ],
+    "recommended_action": "add",
+    "usages_in_rules": 0,
+    "usages_in_queries": 0,
+    "usages_in_dashboards": 0,
+    "kept_labels": [
+      "__name__",
+      "cluster",
+      "k8s_cluster_name",
+      "pool_name"
+    ],
+    "total_series_after_aggregation": 1,
+    "total_series_before_aggregation": 9,
+    "raw_series_count": 9,
+    "current_series_count": 9,
+    "recommended_series_count": 1
+  },
+  {
+    "metric": "db_client_connections_timeouts_total",
+    "drop_labels": [
+      "instance",
+      "job"
+    ],
+    "aggregations": [
+      "sum:counter"
+    ],
+    "recommended_action": "add",
+    "usages_in_rules": 0,
+    "usages_in_queries": 0,
+    "usages_in_dashboards": 0,
+    "kept_labels": [
+      "__name__",
+      "cluster",
+      "k8s_cluster_name",
+      "pool_name"
+    ],
+    "total_series_after_aggregation": 1,
+    "total_series_before_aggregation": 9,
+    "raw_series_count": 9,
+    "current_series_count": 9,
+    "recommended_series_count": 1
+  },
+  {
+    "metric": "db_client_connections_use_time_milliseconds_count",
+    "drop_labels": [
+      "instance",
+      "job"
+    ],
+    "aggregations": [
+      "sum:counter"
+    ],
+    "recommended_action": "add",
+    "usages_in_rules": 0,
+    "usages_in_queries": 0,
+    "usages_in_dashboards": 0,
+    "kept_labels": [
+      "__name__",
+      "cluster",
+      "k8s_cluster_name",
+      "pool_name"
+    ],
+    "total_series_after_aggregation": 1,
+    "total_series_before_aggregation": 9,
+    "raw_series_count": 9,
+    "current_series_count": 9,
+    "recommended_series_count": 1
+  },
+  {
+    "metric": "db_client_connections_use_time_milliseconds_sum",
+    "drop_labels": [
+      "instance",
+      "job"
+    ],
+    "aggregations": [
+      "sum:counter"
+    ],
+    "recommended_action": "add",
+    "usages_in_rules": 0,
+    "usages_in_queries": 0,
+    "usages_in_dashboards": 0,
+    "kept_labels": [
+      "__name__",
+      "cluster",
+      "k8s_cluster_name",
+      "pool_name"
+    ],
+    "total_series_after_aggregation": 1,
+    "total_series_before_aggregation": 9,
+    "raw_series_count": 9,
+    "current_series_count": 9,
+    "recommended_series_count": 1
+  },
+  {
+    "metric": "db_client_connections_wait_time_milliseconds_count",
+    "drop_labels": [
+      "instance",
+      "job"
+    ],
+    "aggregations": [
+      "sum:counter"
+    ],
+    "recommended_action": "add",
+    "usages_in_rules": 0,
+    "usages_in_queries": 0,
+    "usages_in_dashboards": 0,
+    "kept_labels": [
+      "__name__",
+      "cluster",
+      "k8s_cluster_name",
+      "pool_name"
+    ],
+    "total_series_after_aggregation": 1,
+    "total_series_before_aggregation": 9,
+    "raw_series_count": 9,
+    "current_series_count": 9,
+    "recommended_series_count": 1
+  },
+  {
+    "metric": "db_client_connections_wait_time_milliseconds_sum",
+    "drop_labels": [
+      "instance",
+      "job"
+    ],
+    "aggregations": [
+      "sum:counter"
+    ],
+    "recommended_action": "add",
+    "usages_in_rules": 0,
+    "usages_in_queries": 0,
+    "usages_in_dashboards": 0,
+    "kept_labels": [
+      "__name__",
+      "cluster",
+      "k8s_cluster_name",
+      "pool_name"
+    ],
+    "total_series_after_aggregation": 1,
+    "total_series_before_aggregation": 9,
+    "raw_series_count": 9,
+    "current_series_count": 9,
+    "recommended_series_count": 1
+  },
+  {
+    "metric": "kafka_consumer_bytes_consumed_total",
+    "drop_labels": [
+      "client_id",
+      "instance",
+      "job",
+      "topic"
+    ],
+    "aggregations": [
+      "sum:counter"
+    ],
+    "recommended_action": "add",
+    "usages_in_rules": 0,
+    "usages_in_queries": 0,
+    "usages_in_dashboards": 0,
+    "kept_labels": [
+      "__name__",
+      "cluster",
+      "k8s_cluster_name"
+    ],
+    "total_series_after_aggregation": 1,
+    "total_series_before_aggregation": 9,
+    "raw_series_count": 9,
+    "current_series_count": 9,
+    "recommended_series_count": 1
+  },
+  {
+    "metric": "kafka_consumer_commit_sync_time_ns_total",
+    "drop_labels": [
+      "client_id",
+      "instance",
+      "job"
+    ],
+    "aggregations": [
+      "sum:counter"
+    ],
+    "recommended_action": "add",
+    "usages_in_rules": 0,
+    "usages_in_queries": 0,
+    "usages_in_dashboards": 0,
+    "kept_labels": [
+      "__name__",
+      "cluster",
+      "k8s_cluster_name"
+    ],
+    "total_series_after_aggregation": 1,
+    "total_series_before_aggregation": 9,
+    "raw_series_count": 9,
+    "current_series_count": 9,
+    "recommended_series_count": 1
+  },
+  {
+    "metric": "kafka_consumer_commit_total",
+    "drop_labels": [
+      "client_id",
+      "instance",
+      "job"
+    ],
+    "aggregations": [
+      "sum:counter"
+    ],
+    "recommended_action": "add",
+    "usages_in_rules": 0,
+    "usages_in_queries": 0,
+    "usages_in_dashboards": 0,
+    "kept_labels": [
+      "__name__",
+      "cluster",
+      "k8s_cluster_name"
+    ],
+    "total_series_after_aggregation": 1,
+    "total_series_before_aggregation": 9,
+    "raw_series_count": 9,
+    "current_series_count": 9,
+    "recommended_series_count": 1
+  },
+  {
+    "metric": "kafka_consumer_committed_time_ns_total",
+    "drop_labels": [
+      "client_id",
+      "instance",
+      "job"
+    ],
+    "aggregations": [
+      "sum:counter"
+    ],
+    "recommended_action": "add",
+    "usages_in_rules": 0,
+    "usages_in_queries": 0,
+    "usages_in_dashboards": 0,
+    "kept_labels": [
+      "__name__",
+      "cluster",
+      "k8s_cluster_name"
+    ],
+    "total_series_after_aggregation": 1,
+    "total_series_before_aggregation": 9,
+    "raw_series_count": 9,
+    "current_series_count": 9,
+    "recommended_series_count": 1
+  },
+  {
+    "metric": "kafka_consumer_connection_close_total",
+    "drop_labels": [
+      "client_id",
+      "instance",
+      "job"
+    ],
+    "aggregations": [
+      "sum:counter"
+    ],
+    "recommended_action": "add",
+    "usages_in_rules": 0,
+    "usages_in_queries": 0,
+    "usages_in_dashboards": 0,
+    "kept_labels": [
+      "__name__",
+      "cluster",
+      "k8s_cluster_name"
+    ],
+    "total_series_after_aggregation": 1,
+    "total_series_before_aggregation": 9,
+    "raw_series_count": 9,
+    "current_series_count": 9,
+    "recommended_series_count": 1
+  },
+  {
+    "metric": "kafka_consumer_connection_creation_total",
+    "drop_labels": [
+      "client_id",
+      "instance",
+      "job"
+    ],
+    "aggregations": [
+      "sum:counter"
+    ],
+    "recommended_action": "add",
+    "usages_in_rules": 0,
+    "usages_in_queries": 0,
+    "usages_in_dashboards": 0,
+    "kept_labels": [
+      "__name__",
+      "cluster",
+      "k8s_cluster_name"
+    ],
+    "total_series_after_aggregation": 1,
+    "total_series_before_aggregation": 9,
+    "raw_series_count": 9,
+    "current_series_count": 9,
+    "recommended_series_count": 1
+  },
+  {
+    "metric": "kafka_consumer_failed_authentication_total",
+    "drop_labels": [
+      "client_id",
+      "instance",
+      "job"
+    ],
+    "aggregations": [
+      "sum:counter"
+    ],
+    "recommended_action": "add",
+    "usages_in_rules": 0,
+    "usages_in_queries": 0,
+    "usages_in_dashboards": 0,
+    "kept_labels": [
+      "__name__",
+      "cluster",
+      "k8s_cluster_name"
+    ],
+    "total_series_after_aggregation": 1,
+    "total_series_before_aggregation": 9,
+    "raw_series_count": 9,
+    "current_series_count": 9,
+    "recommended_series_count": 1
+  },
+  {
+    "metric": "kafka_consumer_failed_reauthentication_total",
+    "drop_labels": [
+      "client_id",
+      "instance",
+      "job"
+    ],
+    "aggregations": [
+      "sum:counter"
+    ],
+    "recommended_action": "add",
+    "usages_in_rules": 0,
+    "usages_in_queries": 0,
+    "usages_in_dashboards": 0,
+    "kept_labels": [
+      "__name__",
+      "cluster",
+      "k8s_cluster_name"
+    ],
+    "total_series_after_aggregation": 1,
+    "total_series_before_aggregation": 9,
+    "raw_series_count": 9,
+    "current_series_count": 9,
+    "recommended_series_count": 1
+  },
+  {
+    "metric": "kafka_consumer_failed_rebalance_total",
+    "drop_labels": [
+      "client_id",
+      "instance",
+      "job"
+    ],
+    "aggregations": [
+      "sum:counter"
+    ],
+    "recommended_action": "add",
+    "usages_in_rules": 0,
+    "usages_in_queries": 0,
+    "usages_in_dashboards": 0,
+    "kept_labels": [
+      "__name__",
+      "cluster",
+      "k8s_cluster_name"
+    ],
+    "total_series_after_aggregation": 1,
+    "total_series_before_aggregation": 9,
+    "raw_series_count": 9,
+    "current_series_count": 9,
+    "recommended_series_count": 1
+  },
+  {
+    "metric": "kafka_consumer_fetch_total",
+    "drop_labels": [
+      "client_id",
+      "instance",
+      "job"
+    ],
+    "aggregations": [
+      "sum:counter"
+    ],
+    "recommended_action": "add",
+    "usages_in_rules": 0,
+    "usages_in_queries": 0,
+    "usages_in_dashboards": 0,
+    "kept_labels": [
+      "__name__",
+      "cluster",
+      "k8s_cluster_name"
+    ],
+    "total_series_after_aggregation": 1,
+    "total_series_before_aggregation": 9,
+    "raw_series_count": 9,
+    "current_series_count": 9,
+    "recommended_series_count": 1
+  },
+  {
+    "metric": "kafka_consumer_heartbeat_total",
+    "drop_labels": [
+      "client_id",
+      "instance",
+      "job"
+    ],
+    "aggregations": [
+      "sum:counter"
+    ],
+    "recommended_action": "add",
+    "usages_in_rules": 0,
+    "usages_in_queries": 0,
+    "usages_in_dashboards": 0,
+    "kept_labels": [
+      "__name__",
+      "cluster",
+      "k8s_cluster_name"
+    ],
+    "total_series_after_aggregation": 1,
+    "total_series_before_aggregation": 9,
+    "raw_series_count": 9,
+    "current_series_count": 9,
+    "recommended_series_count": 1
+  },
+  {
+    "metric": "kafka_consumer_io_time_ns_total",
+    "drop_labels": [
+      "client_id",
+      "instance",
+      "job"
+    ],
+    "aggregations": [
+      "sum:counter"
+    ],
+    "recommended_action": "add",
+    "usages_in_rules": 0,
+    "usages_in_queries": 0,
+    "usages_in_dashboards": 0,
+    "kept_labels": [
+      "__name__",
+      "cluster",
+      "k8s_cluster_name"
+    ],
+    "total_series_after_aggregation": 1,
+    "total_series_before_aggregation": 9,
+    "raw_series_count": 9,
+    "current_series_count": 9,
+    "recommended_series_count": 1
+  },
+  {
+    "metric": "kafka_consumer_io_wait_time_ns_total",
+    "drop_labels": [
+      "client_id",
+      "instance",
+      "job"
+    ],
+    "aggregations": [
+      "sum:counter"
+    ],
+    "recommended_action": "add",
+    "usages_in_rules": 0,
+    "usages_in_queries": 0,
+    "usages_in_dashboards": 0,
+    "kept_labels": [
+      "__name__",
+      "cluster",
+      "k8s_cluster_name"
+    ],
+    "total_series_after_aggregation": 1,
+    "total_series_before_aggregation": 9,
+    "raw_series_count": 9,
+    "current_series_count": 9,
+    "recommended_series_count": 1
+  },
+  {
+    "metric": "kafka_consumer_io_waittime_total",
+    "drop_labels": [
+      "client_id",
+      "instance",
+      "job"
+    ],
+    "aggregations": [
+      "sum:counter"
+    ],
+    "recommended_action": "add",
+    "usages_in_rules": 0,
+    "usages_in_queries": 0,
+    "usages_in_dashboards": 0,
+    "kept_labels": [
+      "__name__",
+      "cluster",
+      "k8s_cluster_name"
+    ],
+    "total_series_after_aggregation": 1,
+    "total_series_before_aggregation": 9,
+    "raw_series_count": 9,
+    "current_series_count": 9,
+    "recommended_series_count": 1
+  },
+  {
+    "metric": "kafka_consumer_iotime_total",
+    "drop_labels": [
+      "client_id",
+      "instance",
+      "job"
+    ],
+    "aggregations": [
+      "sum:counter"
+    ],
+    "recommended_action": "add",
+    "usages_in_rules": 0,
+    "usages_in_queries": 0,
+    "usages_in_dashboards": 0,
+    "kept_labels": [
+      "__name__",
+      "cluster",
+      "k8s_cluster_name"
+    ],
+    "total_series_after_aggregation": 1,
+    "total_series_before_aggregation": 9,
+    "raw_series_count": 9,
+    "current_series_count": 9,
+    "recommended_series_count": 1
+  },
+  {
+    "metric": "kafka_consumer_join_total",
+    "drop_labels": [
+      "client_id",
+      "instance",
+      "job"
+    ],
+    "aggregations": [
+      "sum:counter"
+    ],
+    "recommended_action": "add",
+    "usages_in_rules": 0,
+    "usages_in_queries": 0,
+    "usages_in_dashboards": 0,
+    "kept_labels": [
+      "__name__",
+      "cluster",
+      "k8s_cluster_name"
+    ],
+    "total_series_after_aggregation": 1,
+    "total_series_before_aggregation": 9,
+    "raw_series_count": 9,
+    "current_series_count": 9,
+    "recommended_series_count": 1
+  },
+  {
+    "metric": "kafka_consumer_network_io_total",
+    "drop_labels": [
+      "client_id",
+      "instance",
+      "job"
+    ],
+    "aggregations": [
+      "sum:counter"
+    ],
+    "recommended_action": "add",
+    "usages_in_rules": 0,
+    "usages_in_queries": 0,
+    "usages_in_dashboards": 0,
+    "kept_labels": [
+      "__name__",
+      "cluster",
+      "k8s_cluster_name"
+    ],
+    "total_series_after_aggregation": 1,
+    "total_series_before_aggregation": 9,
+    "raw_series_count": 9,
+    "current_series_count": 9,
+    "recommended_series_count": 1
+  },
+  {
+    "metric": "kafka_consumer_rebalance_latency_total",
+    "drop_labels": [
+      "client_id",
+      "instance",
+      "job"
+    ],
+    "aggregations": [
+      "sum:counter"
+    ],
+    "recommended_action": "add",
+    "usages_in_rules": 0,
+    "usages_in_queries": 0,
+    "usages_in_dashboards": 0,
+    "kept_labels": [
+      "__name__",
+      "cluster",
+      "k8s_cluster_name"
+    ],
+    "total_series_after_aggregation": 1,
+    "total_series_before_aggregation": 9,
+    "raw_series_count": 9,
+    "current_series_count": 9,
+    "recommended_series_count": 1
+  },
+  {
+    "metric": "kafka_consumer_rebalance_total",
+    "drop_labels": [
+      "client_id",
+      "instance",
+      "job"
+    ],
+    "aggregations": [
+      "sum:counter"
+    ],
+    "recommended_action": "add",
+    "usages_in_rules": 0,
+    "usages_in_queries": 0,
+    "usages_in_dashboards": 0,
+    "kept_labels": [
+      "__name__",
+      "cluster",
+      "k8s_cluster_name"
+    ],
+    "total_series_after_aggregation": 1,
+    "total_series_before_aggregation": 9,
+    "raw_series_count": 9,
+    "current_series_count": 9,
+    "recommended_series_count": 1
+  },
+  {
+    "metric": "kafka_consumer_records_consumed_total",
+    "drop_labels": [
+      "client_id",
+      "instance",
+      "job",
+      "topic"
+    ],
+    "aggregations": [
+      "sum:counter"
+    ],
+    "recommended_action": "add",
+    "usages_in_rules": 0,
+    "usages_in_queries": 0,
+    "usages_in_dashboards": 0,
+    "kept_labels": [
+      "__name__",
+      "cluster",
+      "k8s_cluster_name"
+    ],
+    "total_series_after_aggregation": 1,
+    "total_series_before_aggregation": 9,
+    "raw_series_count": 9,
+    "current_series_count": 9,
+    "recommended_series_count": 1
+  },
+  {
+    "metric": "kafka_consumer_select_total",
+    "drop_labels": [
+      "client_id",
+      "instance",
+      "job"
+    ],
+    "aggregations": [
+      "sum:counter"
+    ],
+    "recommended_action": "add",
+    "usages_in_rules": 0,
+    "usages_in_queries": 0,
+    "usages_in_dashboards": 0,
+    "kept_labels": [
+      "__name__",
+      "cluster",
+      "k8s_cluster_name"
+    ],
+    "total_series_after_aggregation": 1,
+    "total_series_before_aggregation": 9,
+    "raw_series_count": 9,
+    "current_series_count": 9,
+    "recommended_series_count": 1
+  },
+  {
+    "metric": "kafka_consumer_successful_authentication_no_reauth_total",
+    "drop_labels": [
+      "client_id",
+      "instance",
+      "job"
+    ],
+    "aggregations": [
+      "sum:counter"
+    ],
+    "recommended_action": "add",
+    "usages_in_rules": 0,
+    "usages_in_queries": 0,
+    "usages_in_dashboards": 0,
+    "kept_labels": [
+      "__name__",
+      "cluster",
+      "k8s_cluster_name"
+    ],
+    "total_series_after_aggregation": 1,
+    "total_series_before_aggregation": 9,
+    "raw_series_count": 9,
+    "current_series_count": 9,
+    "recommended_series_count": 1
+  },
+  {
+    "metric": "kafka_consumer_successful_authentication_total",
+    "drop_labels": [
+      "client_id",
+      "instance",
+      "job"
+    ],
+    "aggregations": [
+      "sum:counter"
+    ],
+    "recommended_action": "add",
+    "usages_in_rules": 0,
+    "usages_in_queries": 0,
+    "usages_in_dashboards": 0,
+    "kept_labels": [
+      "__name__",
+      "cluster",
+      "k8s_cluster_name"
+    ],
+    "total_series_after_aggregation": 1,
+    "total_series_before_aggregation": 9,
+    "raw_series_count": 9,
+    "current_series_count": 9,
+    "recommended_series_count": 1
+  },
+  {
+    "metric": "kafka_consumer_successful_reauthentication_total",
+    "drop_labels": [
+      "client_id",
+      "instance",
+      "job"
+    ],
+    "aggregations": [
+      "sum:counter"
+    ],
+    "recommended_action": "add",
+    "usages_in_rules": 0,
+    "usages_in_queries": 0,
+    "usages_in_dashboards": 0,
+    "kept_labels": [
+      "__name__",
+      "cluster",
+      "k8s_cluster_name"
+    ],
+    "total_series_after_aggregation": 1,
+    "total_series_before_aggregation": 9,
+    "raw_series_count": 9,
+    "current_series_count": 9,
+    "recommended_series_count": 1
+  },
+  {
+    "metric": "kafka_consumer_sync_total",
+    "drop_labels": [
+      "client_id",
+      "instance",
+      "job"
+    ],
+    "aggregations": [
+      "sum:counter"
+    ],
+    "recommended_action": "add",
+    "usages_in_rules": 0,
+    "usages_in_queries": 0,
+    "usages_in_dashboards": 0,
+    "kept_labels": [
+      "__name__",
+      "cluster",
+      "k8s_cluster_name"
+    ],
+    "total_series_after_aggregation": 1,
+    "total_series_before_aggregation": 9,
+    "raw_series_count": 9,
+    "current_series_count": 9,
+    "recommended_series_count": 1
+  },
+  {
+    "metric": "aws_kafka_bytes_in_per_sec_average",
+    "drop_labels": [
+      "dimension_Broker_ID",
+      "dimension_Topic"
+    ],
+    "aggregations": [
+      "count",
+      "sum"
+    ],
+    "recommended_action": "add",
+    "usages_in_rules": 0,
+    "usages_in_queries": 16,
+    "usages_in_dashboards": 1,
+    "kept_labels": [
+      "__name__",
+      "account_id",
+      "dimension_Cluster_Name",
+      "job",
+      "name",
+      "region",
+      "scrape_job",
+      "tag_Owner"
+    ],
+    "total_series_after_aggregation": 2,
+    "total_series_before_aggregation": 9,
+    "raw_series_count": 9,
+    "current_series_count": 9,
+    "recommended_series_count": 2
+  },
+  {
+    "metric": "jvm_cpu_count",
+    "drop_labels": [
+      "instance",
+      "job"
+    ],
+    "aggregations": [
+      "count",
+      "sum",
+      "sum:counter"
+    ],
+    "recommended_action": "add",
+    "usages_in_rules": 0,
+    "usages_in_queries": 0,
+    "usages_in_dashboards": 0,
+    "kept_labels": [
+      "__name__",
+      "cluster",
+      "k8s_cluster_name"
+    ],
+    "total_series_after_aggregation": 3,
+    "total_series_before_aggregation": 10,
+    "raw_series_count": 10,
+    "current_series_count": 10,
+    "recommended_series_count": 3
+  },
+  {
+    "metric": "jvm_cpu_recent_utilization_ratio",
+    "drop_labels": [
+      "instance",
+      "job"
+    ],
+    "aggregations": [
+      "count",
+      "sum",
+      "sum:counter"
+    ],
+    "recommended_action": "add",
+    "usages_in_rules": 0,
+    "usages_in_queries": 0,
+    "usages_in_dashboards": 1,
+    "kept_labels": [
+      "__name__",
+      "cluster",
+      "k8s_cluster_name"
+    ],
+    "total_series_after_aggregation": 3,
+    "total_series_before_aggregation": 10,
+    "raw_series_count": 10,
+    "current_series_count": 10,
+    "recommended_series_count": 3
+  },
+  {
+    "metric": "kafka_producer_response_total",
+    "drop_labels": [
+      "client_id",
+      "instance",
+      "job",
+      "node_id"
+    ],
+    "aggregations": [
+      "sum:counter"
+    ],
+    "recommended_action": "add",
+    "usages_in_rules": 0,
+    "usages_in_queries": 0,
+    "usages_in_dashboards": 0,
+    "kept_labels": [
+      "__name__",
+      "asserts_env",
+      "asserts_source",
+      "cluster",
+      "k8s_cluster_name"
+    ],
+    "total_series_after_aggregation": 1,
+    "total_series_before_aggregation": 8,
+    "raw_series_count": 8,
+    "current_series_count": 8,
+    "recommended_series_count": 1
+  },
+  {
+    "metric": "queueSize_ratio",
+    "drop_labels": [
+      "instance",
+      "job"
+    ],
+    "aggregations": [
+      "count",
+      "sum",
+      "sum:counter"
+    ],
+    "recommended_action": "add",
+    "usages_in_rules": 0,
+    "usages_in_queries": 0,
+    "usages_in_dashboards": 0,
+    "kept_labels": [
+      "__name__",
+      "cluster",
+      "k8s_cluster_name",
+      "processorType"
+    ],
+    "total_series_after_aggregation": 3,
+    "total_series_before_aggregation": 10,
+    "raw_series_count": 10,
+    "current_series_count": 10,
+    "recommended_series_count": 3
+  },
+  {
+    "metric": "db_client_connections_idle_min",
+    "drop_labels": [
+      "instance",
+      "job"
+    ],
+    "aggregations": [
+      "count",
+      "sum",
+      "sum:counter"
+    ],
+    "recommended_action": "add",
+    "usages_in_rules": 0,
+    "usages_in_queries": 0,
+    "usages_in_dashboards": 0,
+    "kept_labels": [
+      "__name__",
+      "cluster",
+      "k8s_cluster_name",
+      "pool_name"
+    ],
+    "total_series_after_aggregation": 3,
+    "total_series_before_aggregation": 9,
+    "raw_series_count": 9,
+    "current_series_count": 9,
+    "recommended_series_count": 3
+  },
+  {
+    "metric": "db_client_connections_max",
+    "drop_labels": [
+      "instance",
+      "job"
+    ],
+    "aggregations": [
+      "count",
+      "sum",
+      "sum:counter"
+    ],
+    "recommended_action": "add",
+    "usages_in_rules": 0,
+    "usages_in_queries": 0,
+    "usages_in_dashboards": 0,
+    "kept_labels": [
+      "__name__",
+      "cluster",
+      "k8s_cluster_name",
+      "pool_name"
+    ],
+    "total_series_after_aggregation": 3,
+    "total_series_before_aggregation": 9,
+    "raw_series_count": 9,
+    "current_series_count": 9,
+    "recommended_series_count": 3
+  },
+  {
+    "metric": "db_client_connections_pending_requests",
+    "drop_labels": [
+      "instance",
+      "job"
+    ],
+    "aggregations": [
+      "count",
+      "sum",
+      "sum:counter"
+    ],
+    "recommended_action": "add",
+    "usages_in_rules": 0,
+    "usages_in_queries": 0,
+    "usages_in_dashboards": 0,
+    "kept_labels": [
+      "__name__",
+      "cluster",
+      "k8s_cluster_name",
+      "pool_name"
+    ],
+    "total_series_after_aggregation": 3,
+    "total_series_before_aggregation": 9,
+    "raw_series_count": 9,
+    "current_series_count": 9,
+    "recommended_series_count": 3
+  },
+  {
+    "metric": "kafka_consumer_assigned_partitions",
+    "drop_labels": [
+      "client_id",
+      "instance",
+      "job"
+    ],
+    "aggregations": [
+      "count",
+      "sum",
+      "sum:counter"
+    ],
+    "recommended_action": "add",
+    "usages_in_rules": 0,
+    "usages_in_queries": 0,
+    "usages_in_dashboards": 0,
+    "kept_labels": [
+      "__name__",
+      "cluster",
+      "k8s_cluster_name"
+    ],
+    "total_series_after_aggregation": 3,
+    "total_series_before_aggregation": 9,
+    "raw_series_count": 9,
+    "current_series_count": 9,
+    "recommended_series_count": 3
+  },
+  {
+    "metric": "kafka_consumer_bytes_consumed_rate",
+    "drop_labels": [
+      "client_id",
+      "instance",
+      "job",
+      "topic"
+    ],
+    "aggregations": [
+      "count",
+      "sum",
+      "sum:counter"
+    ],
+    "recommended_action": "add",
+    "usages_in_rules": 0,
+    "usages_in_queries": 0,
+    "usages_in_dashboards": 0,
+    "kept_labels": [
+      "__name__",
+      "cluster",
+      "k8s_cluster_name"
+    ],
+    "total_series_after_aggregation": 3,
+    "total_series_before_aggregation": 9,
+    "raw_series_count": 9,
+    "current_series_count": 9,
+    "recommended_series_count": 3
+  },
+  {
+    "metric": "kafka_consumer_commit_rate",
+    "drop_labels": [
+      "client_id",
+      "instance",
+      "job"
+    ],
+    "aggregations": [
+      "count",
+      "sum",
+      "sum:counter"
+    ],
+    "recommended_action": "add",
+    "usages_in_rules": 0,
+    "usages_in_queries": 0,
+    "usages_in_dashboards": 0,
+    "kept_labels": [
+      "__name__",
+      "cluster",
+      "k8s_cluster_name"
+    ],
+    "total_series_after_aggregation": 3,
+    "total_series_before_aggregation": 9,
+    "raw_series_count": 9,
+    "current_series_count": 9,
+    "recommended_series_count": 3
+  },
+  {
+    "metric": "kafka_consumer_connection_close_rate",
+    "drop_labels": [
+      "client_id",
+      "instance",
+      "job"
+    ],
+    "aggregations": [
+      "count",
+      "sum",
+      "sum:counter"
+    ],
+    "recommended_action": "add",
+    "usages_in_rules": 0,
+    "usages_in_queries": 0,
+    "usages_in_dashboards": 0,
+    "kept_labels": [
+      "__name__",
+      "cluster",
+      "k8s_cluster_name"
+    ],
+    "total_series_after_aggregation": 3,
+    "total_series_before_aggregation": 9,
+    "raw_series_count": 9,
+    "current_series_count": 9,
+    "recommended_series_count": 3
+  },
+  {
+    "metric": "kafka_consumer_connection_count",
+    "drop_labels": [
+      "client_id",
+      "instance",
+      "job"
+    ],
+    "aggregations": [
+      "count",
+      "sum",
+      "sum:counter"
+    ],
+    "recommended_action": "add",
+    "usages_in_rules": 0,
+    "usages_in_queries": 0,
+    "usages_in_dashboards": 0,
+    "kept_labels": [
+      "__name__",
+      "cluster",
+      "k8s_cluster_name"
+    ],
+    "total_series_after_aggregation": 3,
+    "total_series_before_aggregation": 9,
+    "raw_series_count": 9,
+    "current_series_count": 9,
+    "recommended_series_count": 3
+  },
+  {
+    "metric": "kafka_consumer_connection_creation_rate",
+    "drop_labels": [
+      "client_id",
+      "instance",
+      "job"
+    ],
+    "aggregations": [
+      "count",
+      "sum",
+      "sum:counter"
+    ],
+    "recommended_action": "add",
+    "usages_in_rules": 0,
+    "usages_in_queries": 0,
+    "usages_in_dashboards": 0,
+    "kept_labels": [
+      "__name__",
+      "cluster",
+      "k8s_cluster_name"
+    ],
+    "total_series_after_aggregation": 3,
+    "total_series_before_aggregation": 9,
+    "raw_series_count": 9,
+    "current_series_count": 9,
+    "recommended_series_count": 3
+  },
+  {
+    "metric": "kafka_consumer_failed_authentication_rate",
+    "drop_labels": [
+      "client_id",
+      "instance",
+      "job"
+    ],
+    "aggregations": [
+      "count",
+      "sum",
+      "sum:counter"
+    ],
+    "recommended_action": "add",
+    "usages_in_rules": 0,
+    "usages_in_queries": 0,
+    "usages_in_dashboards": 0,
+    "kept_labels": [
+      "__name__",
+      "cluster",
+      "k8s_cluster_name"
+    ],
+    "total_series_after_aggregation": 3,
+    "total_series_before_aggregation": 9,
+    "raw_series_count": 9,
+    "current_series_count": 9,
+    "recommended_series_count": 3
+  },
+  {
+    "metric": "kafka_consumer_failed_reauthentication_rate",
+    "drop_labels": [
+      "client_id",
+      "instance",
+      "job"
+    ],
+    "aggregations": [
+      "count",
+      "sum",
+      "sum:counter"
+    ],
+    "recommended_action": "add",
+    "usages_in_rules": 0,
+    "usages_in_queries": 0,
+    "usages_in_dashboards": 0,
+    "kept_labels": [
+      "__name__",
+      "cluster",
+      "k8s_cluster_name"
+    ],
+    "total_series_after_aggregation": 3,
+    "total_series_before_aggregation": 9,
+    "raw_series_count": 9,
+    "current_series_count": 9,
+    "recommended_series_count": 3
+  },
+  {
+    "metric": "kafka_consumer_failed_rebalance_rate_per_hour",
+    "drop_labels": [
+      "client_id",
+      "instance",
+      "job"
+    ],
+    "aggregations": [
+      "count",
+      "sum",
+      "sum:counter"
+    ],
+    "recommended_action": "add",
+    "usages_in_rules": 0,
+    "usages_in_queries": 0,
+    "usages_in_dashboards": 0,
+    "kept_labels": [
+      "__name__",
+      "cluster",
+      "k8s_cluster_name"
+    ],
+    "total_series_after_aggregation": 3,
+    "total_series_before_aggregation": 9,
+    "raw_series_count": 9,
+    "current_series_count": 9,
+    "recommended_series_count": 3
+  },
+  {
+    "metric": "kafka_consumer_fetch_rate",
+    "drop_labels": [
+      "client_id",
+      "instance",
+      "job"
+    ],
+    "aggregations": [
+      "count",
+      "sum",
+      "sum:counter"
+    ],
+    "recommended_action": "add",
+    "usages_in_rules": 0,
+    "usages_in_queries": 0,
+    "usages_in_dashboards": 0,
+    "kept_labels": [
+      "__name__",
+      "cluster",
+      "k8s_cluster_name"
+    ],
+    "total_series_after_aggregation": 3,
+    "total_series_before_aggregation": 9,
+    "raw_series_count": 9,
+    "current_series_count": 9,
+    "recommended_series_count": 3
+  },
+  {
+    "metric": "kafka_consumer_heartbeat_rate",
+    "drop_labels": [
+      "client_id",
+      "instance",
+      "job"
+    ],
+    "aggregations": [
+      "count",
+      "sum",
+      "sum:counter"
+    ],
+    "recommended_action": "add",
+    "usages_in_rules": 0,
+    "usages_in_queries": 0,
+    "usages_in_dashboards": 0,
+    "kept_labels": [
+      "__name__",
+      "cluster",
+      "k8s_cluster_name"
+    ],
+    "total_series_after_aggregation": 3,
+    "total_series_before_aggregation": 9,
+    "raw_series_count": 9,
+    "current_series_count": 9,
+    "recommended_series_count": 3
+  },
+  {
+    "metric": "kafka_consumer_join_rate",
+    "drop_labels": [
+      "client_id",
+      "instance",
+      "job"
+    ],
+    "aggregations": [
+      "count",
+      "sum",
+      "sum:counter"
+    ],
+    "recommended_action": "add",
+    "usages_in_rules": 0,
+    "usages_in_queries": 0,
+    "usages_in_dashboards": 0,
+    "kept_labels": [
+      "__name__",
+      "cluster",
+      "k8s_cluster_name"
+    ],
+    "total_series_after_aggregation": 3,
+    "total_series_before_aggregation": 9,
+    "raw_series_count": 9,
+    "current_series_count": 9,
+    "recommended_series_count": 3
+  },
+  {
+    "metric": "kafka_consumer_last_heartbeat_seconds_ago",
+    "drop_labels": [
+      "client_id",
+      "instance",
+      "job"
+    ],
+    "aggregations": [
+      "count",
+      "sum",
+      "sum:counter"
+    ],
+    "recommended_action": "add",
+    "usages_in_rules": 0,
+    "usages_in_queries": 0,
+    "usages_in_dashboards": 0,
+    "kept_labels": [
+      "__name__",
+      "cluster",
+      "k8s_cluster_name"
+    ],
+    "total_series_after_aggregation": 3,
+    "total_series_before_aggregation": 9,
+    "raw_series_count": 9,
+    "current_series_count": 9,
+    "recommended_series_count": 3
+  },
+  {
+    "metric": "kafka_consumer_last_poll_seconds_ago",
+    "drop_labels": [
+      "client_id",
+      "instance",
+      "job"
+    ],
+    "aggregations": [
+      "count",
+      "sum",
+      "sum:counter"
+    ],
+    "recommended_action": "add",
+    "usages_in_rules": 0,
+    "usages_in_queries": 0,
+    "usages_in_dashboards": 0,
+    "kept_labels": [
+      "__name__",
+      "cluster",
+      "k8s_cluster_name"
+    ],
+    "total_series_after_aggregation": 3,
+    "total_series_before_aggregation": 9,
+    "raw_series_count": 9,
+    "current_series_count": 9,
+    "recommended_series_count": 3
+  },
+  {
+    "metric": "kafka_consumer_last_rebalance_seconds_ago",
+    "drop_labels": [
+      "client_id",
+      "instance",
+      "job"
+    ],
+    "aggregations": [
+      "count",
+      "sum",
+      "sum:counter"
+    ],
+    "recommended_action": "add",
+    "usages_in_rules": 0,
+    "usages_in_queries": 0,
+    "usages_in_dashboards": 0,
+    "kept_labels": [
+      "__name__",
+      "cluster",
+      "k8s_cluster_name"
+    ],
+    "total_series_after_aggregation": 3,
+    "total_series_before_aggregation": 9,
+    "raw_series_count": 9,
+    "current_series_count": 9,
+    "recommended_series_count": 3
+  },
+  {
+    "metric": "kafka_consumer_network_io_rate",
+    "drop_labels": [
+      "client_id",
+      "instance",
+      "job"
+    ],
+    "aggregations": [
+      "count",
+      "sum",
+      "sum:counter"
+    ],
+    "recommended_action": "add",
+    "usages_in_rules": 0,
+    "usages_in_queries": 0,
+    "usages_in_dashboards": 0,
+    "kept_labels": [
+      "__name__",
+      "cluster",
+      "k8s_cluster_name"
+    ],
+    "total_series_after_aggregation": 3,
+    "total_series_before_aggregation": 9,
+    "raw_series_count": 9,
+    "current_series_count": 9,
+    "recommended_series_count": 3
+  },
+  {
+    "metric": "kafka_consumer_rebalance_rate_per_hour",
+    "drop_labels": [
+      "client_id",
+      "instance",
+      "job"
+    ],
+    "aggregations": [
+      "count",
+      "sum",
+      "sum:counter"
+    ],
+    "recommended_action": "add",
+    "usages_in_rules": 0,
+    "usages_in_queries": 0,
+    "usages_in_dashboards": 0,
+    "kept_labels": [
+      "__name__",
+      "cluster",
+      "k8s_cluster_name"
+    ],
+    "total_series_after_aggregation": 3,
+    "total_series_before_aggregation": 9,
+    "raw_series_count": 9,
+    "current_series_count": 9,
+    "recommended_series_count": 3
+  },
+  {
+    "metric": "kafka_consumer_records_consumed_rate",
+    "drop_labels": [
+      "client_id",
+      "instance",
+      "job",
+      "topic"
+    ],
+    "aggregations": [
+      "count",
+      "sum",
+      "sum:counter"
+    ],
+    "recommended_action": "add",
+    "usages_in_rules": 0,
+    "usages_in_queries": 0,
+    "usages_in_dashboards": 0,
+    "kept_labels": [
+      "__name__",
+      "cluster",
+      "k8s_cluster_name"
+    ],
+    "total_series_after_aggregation": 3,
+    "total_series_before_aggregation": 9,
+    "raw_series_count": 9,
+    "current_series_count": 9,
+    "recommended_series_count": 3
+  },
+  {
+    "metric": "kafka_consumer_select_rate",
+    "drop_labels": [
+      "client_id",
+      "instance",
+      "job"
+    ],
+    "aggregations": [
+      "count",
+      "sum",
+      "sum:counter"
+    ],
+    "recommended_action": "add",
+    "usages_in_rules": 0,
+    "usages_in_queries": 0,
+    "usages_in_dashboards": 0,
+    "kept_labels": [
+      "__name__",
+      "cluster",
+      "k8s_cluster_name"
+    ],
+    "total_series_after_aggregation": 3,
+    "total_series_before_aggregation": 9,
+    "raw_series_count": 9,
+    "current_series_count": 9,
+    "recommended_series_count": 3
+  },
+  {
+    "metric": "kafka_consumer_successful_authentication_rate",
+    "drop_labels": [
+      "client_id",
+      "instance",
+      "job"
+    ],
+    "aggregations": [
+      "count",
+      "sum",
+      "sum:counter"
+    ],
+    "recommended_action": "add",
+    "usages_in_rules": 0,
+    "usages_in_queries": 0,
+    "usages_in_dashboards": 0,
+    "kept_labels": [
+      "__name__",
+      "cluster",
+      "k8s_cluster_name"
+    ],
+    "total_series_after_aggregation": 3,
+    "total_series_before_aggregation": 9,
+    "raw_series_count": 9,
+    "current_series_count": 9,
+    "recommended_series_count": 3
+  },
+  {
+    "metric": "kafka_consumer_successful_reauthentication_rate",
+    "drop_labels": [
+      "client_id",
+      "instance",
+      "job"
+    ],
+    "aggregations": [
+      "count",
+      "sum",
+      "sum:counter"
+    ],
+    "recommended_action": "add",
+    "usages_in_rules": 0,
+    "usages_in_queries": 0,
+    "usages_in_dashboards": 0,
+    "kept_labels": [
+      "__name__",
+      "cluster",
+      "k8s_cluster_name"
+    ],
+    "total_series_after_aggregation": 3,
+    "total_series_before_aggregation": 9,
+    "raw_series_count": 9,
+    "current_series_count": 9,
+    "recommended_series_count": 3
+  },
+  {
+    "metric": "kafka_consumer_sync_rate",
+    "drop_labels": [
+      "client_id",
+      "instance",
+      "job"
+    ],
+    "aggregations": [
+      "count",
+      "sum",
+      "sum:counter"
+    ],
+    "recommended_action": "add",
+    "usages_in_rules": 0,
+    "usages_in_queries": 0,
+    "usages_in_dashboards": 0,
+    "kept_labels": [
+      "__name__",
+      "cluster",
+      "k8s_cluster_name"
+    ],
+    "total_series_after_aggregation": 3,
+    "total_series_before_aggregation": 9,
+    "raw_series_count": 9,
+    "current_series_count": 9,
+    "recommended_series_count": 3
+  },
+  {
+    "metric": "kube_node_status_addresses",
+    "drop_labels": [
+      "address",
+      "node",
+      "type"
+    ],
+    "aggregations": [
+      "count",
+      "sum",
+      "sum:counter"
+    ],
+    "recommended_action": "add",
+    "usages_in_rules": 0,
+    "usages_in_queries": 0,
+    "usages_in_dashboards": 1,
+    "kept_labels": [
+      "__name__",
+      "asserts_env",
+      "cluster",
+      "instance",
+      "job",
+      "k8s_cluster_name",
+      "source"
+    ],
+    "total_series_after_aggregation": 3,
+    "total_series_before_aggregation": 9,
+    "raw_series_count": 9,
+    "current_series_count": 9,
+    "recommended_series_count": 3
+  },
+  {
+    "metric": "kubelet_running_containers",
+    "drop_labels": [
+      "container_state",
+      "node"
+    ],
+    "aggregations": [
+      "sum"
+    ],
+    "recommended_action": "add",
+    "usages_in_rules": 0,
+    "usages_in_queries": 70,
+    "usages_in_dashboards": 4,
+    "kept_labels": [
+      "__name__",
+      "asserts_env",
+      "asserts_site",
+      "cluster",
+      "instance",
+      "job",
+      "k8s_cluster_name",
+      "namespace",
+      "service",
+      "source"
+    ],
+    "total_series_after_aggregation": 3,
+    "total_series_before_aggregation": 9,
+    "raw_series_count": 9,
+    "current_series_count": 9,
+    "recommended_series_count": 3
+  },
+  {
+    "metric": "storage_operation_duration_seconds_count",
+    "drop_labels": [
+      "migrated",
+      "node",
+      "status"
+    ],
+    "aggregations": [
+      "sum:counter"
+    ],
+    "recommended_action": "add",
+    "usages_in_rules": 0,
+    "usages_in_queries": 0,
+    "usages_in_dashboards": 1,
+    "kept_labels": [
+      "__name__",
+      "asserts_env",
+      "asserts_site",
+      "cluster",
+      "instance",
+      "job",
+      "k8s_cluster_name",
+      "namespace",
+      "operation_name",
+      "service",
+      "source",
+      "volume_plugin"
+    ],
+    "total_series_after_aggregation": 35,
+    "total_series_before_aggregation": 41,
+    "raw_series_count": 41,
+    "current_series_count": 41,
+    "recommended_series_count": 35
+  },
+  {
+    "metric": "kafka_consumer_fetch_latency_avg",
+    "drop_labels": [
+      "client_id",
+      "instance",
+      "job"
+    ],
+    "aggregations": [
+      "count",
+      "sum",
+      "sum:counter"
+    ],
+    "recommended_action": "add",
+    "usages_in_rules": 0,
+    "usages_in_queries": 0,
+    "usages_in_dashboards": 0,
+    "kept_labels": [
+      "__name__",
+      "cluster",
+      "k8s_cluster_name"
+    ],
+    "total_series_after_aggregation": 3,
+    "total_series_before_aggregation": 8,
+    "raw_series_count": 8,
+    "current_series_count": 8,
+    "recommended_series_count": 3
+  },
+  {
+    "metric": "kafka_consumer_fetch_latency_max",
+    "drop_labels": [
+      "client_id",
+      "instance",
+      "job"
+    ],
+    "aggregations": [
+      "count",
+      "sum",
+      "sum:counter"
+    ],
+    "recommended_action": "add",
+    "usages_in_rules": 0,
+    "usages_in_queries": 0,
+    "usages_in_dashboards": 0,
+    "kept_labels": [
+      "__name__",
+      "cluster",
+      "k8s_cluster_name"
+    ],
+    "total_series_after_aggregation": 3,
+    "total_series_before_aggregation": 8,
+    "raw_series_count": 8,
+    "current_series_count": 8,
+    "recommended_series_count": 3
+  },
+  {
+    "metric": "kafka_consumer_fetch_throttle_time_avg",
+    "drop_labels": [
+      "client_id",
+      "instance",
+      "job"
+    ],
+    "aggregations": [
+      "count",
+      "sum",
+      "sum:counter"
+    ],
+    "recommended_action": "add",
+    "usages_in_rules": 0,
+    "usages_in_queries": 0,
+    "usages_in_dashboards": 0,
+    "kept_labels": [
+      "__name__",
+      "cluster",
+      "k8s_cluster_name"
+    ],
+    "total_series_after_aggregation": 3,
+    "total_series_before_aggregation": 8,
+    "raw_series_count": 8,
+    "current_series_count": 8,
+    "recommended_series_count": 3
+  },
+  {
+    "metric": "kafka_consumer_fetch_throttle_time_max",
+    "drop_labels": [
+      "client_id",
+      "instance",
+      "job"
+    ],
+    "aggregations": [
+      "count",
+      "sum",
+      "sum:counter"
+    ],
+    "recommended_action": "add",
+    "usages_in_rules": 0,
+    "usages_in_queries": 0,
+    "usages_in_dashboards": 0,
+    "kept_labels": [
+      "__name__",
+      "cluster",
+      "k8s_cluster_name"
+    ],
+    "total_series_after_aggregation": 3,
+    "total_series_before_aggregation": 8,
+    "raw_series_count": 8,
+    "current_series_count": 8,
+    "recommended_series_count": 3
+  },
+  {
+    "metric": "kafka_consumer_heartbeat_response_time_max",
+    "drop_labels": [
+      "client_id",
+      "instance",
+      "job"
+    ],
+    "aggregations": [
+      "count",
+      "sum",
+      "sum:counter"
+    ],
+    "recommended_action": "add",
+    "usages_in_rules": 0,
+    "usages_in_queries": 0,
+    "usages_in_dashboards": 0,
+    "kept_labels": [
+      "__name__",
+      "cluster",
+      "k8s_cluster_name"
+    ],
+    "total_series_after_aggregation": 3,
+    "total_series_before_aggregation": 8,
+    "raw_series_count": 8,
+    "current_series_count": 8,
+    "recommended_series_count": 3
+  },
+  {
+    "metric": "kafka_consumer_poll_idle_ratio_avg",
+    "drop_labels": [
+      "client_id",
+      "instance",
+      "job"
+    ],
+    "aggregations": [
+      "count",
+      "sum",
+      "sum:counter"
+    ],
+    "recommended_action": "add",
+    "usages_in_rules": 0,
+    "usages_in_queries": 0,
+    "usages_in_dashboards": 0,
+    "kept_labels": [
+      "__name__",
+      "cluster",
+      "k8s_cluster_name"
+    ],
+    "total_series_after_aggregation": 3,
+    "total_series_before_aggregation": 8,
+    "raw_series_count": 8,
+    "current_series_count": 8,
+    "recommended_series_count": 3
+  },
+  {
+    "metric": "kafka_consumer_time_between_poll_avg",
+    "drop_labels": [
+      "client_id",
+      "instance",
+      "job"
+    ],
+    "aggregations": [
+      "count",
+      "sum",
+      "sum:counter"
+    ],
+    "recommended_action": "add",
+    "usages_in_rules": 0,
+    "usages_in_queries": 0,
+    "usages_in_dashboards": 0,
+    "kept_labels": [
+      "__name__",
+      "cluster",
+      "k8s_cluster_name"
+    ],
+    "total_series_after_aggregation": 3,
+    "total_series_before_aggregation": 8,
+    "raw_series_count": 8,
+    "current_series_count": 8,
+    "recommended_series_count": 3
+  },
+  {
+    "metric": "kafka_consumer_time_between_poll_max",
+    "drop_labels": [
+      "client_id",
+      "instance",
+      "job"
+    ],
+    "aggregations": [
+      "count",
+      "sum",
+      "sum:counter"
+    ],
+    "recommended_action": "add",
+    "usages_in_rules": 0,
+    "usages_in_queries": 0,
+    "usages_in_dashboards": 0,
+    "kept_labels": [
+      "__name__",
+      "cluster",
+      "k8s_cluster_name"
+    ],
+    "total_series_after_aggregation": 3,
+    "total_series_before_aggregation": 8,
+    "raw_series_count": 8,
+    "current_series_count": 8,
+    "recommended_series_count": 3
+  },
+  {
+    "metric": "kafka_producer_incoming_byte_rate",
+    "drop_labels": [
+      "client_id",
+      "instance",
+      "job",
+      "node_id"
+    ],
+    "aggregations": [
+      "count",
+      "sum",
+      "sum:counter"
+    ],
+    "recommended_action": "add",
+    "usages_in_rules": 0,
+    "usages_in_queries": 0,
+    "usages_in_dashboards": 0,
+    "kept_labels": [
+      "__name__",
+      "asserts_env",
+      "cluster",
+      "k8s_cluster_name"
+    ],
+    "total_series_after_aggregation": 3,
+    "total_series_before_aggregation": 8,
+    "raw_series_count": 8,
+    "current_series_count": 8,
+    "recommended_series_count": 3
+  },
+  {
+    "metric": "kafka_producer_outgoing_byte_rate",
+    "drop_labels": [
+      "client_id",
+      "instance",
+      "job",
+      "node_id"
+    ],
+    "aggregations": [
+      "count",
+      "sum",
+      "sum:counter"
+    ],
+    "recommended_action": "add",
+    "usages_in_rules": 0,
+    "usages_in_queries": 0,
+    "usages_in_dashboards": 0,
+    "kept_labels": [
+      "__name__",
+      "asserts_env",
+      "cluster",
+      "k8s_cluster_name"
+    ],
+    "total_series_after_aggregation": 3,
+    "total_series_before_aggregation": 8,
+    "raw_series_count": 8,
+    "current_series_count": 8,
+    "recommended_series_count": 3
+  },
+  {
+    "metric": "kafka_producer_request_rate",
+    "drop_labels": [
+      "client_id",
+      "instance",
+      "job",
+      "node_id"
+    ],
+    "aggregations": [
+      "count",
+      "sum",
+      "sum:counter"
+    ],
+    "recommended_action": "add",
+    "usages_in_rules": 0,
+    "usages_in_queries": 0,
+    "usages_in_dashboards": 0,
+    "kept_labels": [
+      "__name__",
+      "asserts_env",
+      "cluster",
+      "k8s_cluster_name"
+    ],
+    "total_series_after_aggregation": 3,
+    "total_series_before_aggregation": 8,
+    "raw_series_count": 8,
+    "current_series_count": 8,
+    "recommended_series_count": 3
+  },
+  {
+    "metric": "kafka_producer_response_rate",
+    "drop_labels": [
+      "client_id",
+      "instance",
+      "job",
+      "node_id"
+    ],
+    "aggregations": [
+      "count",
+      "sum",
+      "sum:counter"
+    ],
+    "recommended_action": "add",
+    "usages_in_rules": 0,
+    "usages_in_queries": 0,
+    "usages_in_dashboards": 0,
+    "kept_labels": [
+      "__name__",
+      "asserts_env",
+      "cluster",
+      "k8s_cluster_name"
+    ],
+    "total_series_after_aggregation": 3,
+    "total_series_before_aggregation": 8,
+    "raw_series_count": 8,
+    "current_series_count": 8,
+    "recommended_series_count": 3
+  },
+  {
+    "metric": "http_server_duration_milliseconds_count",
+    "drop_labels": [
+      "http_method",
+      "http_server_name",
+      "http_status_code",
+      "http_target"
+    ],
+    "aggregations": [
+      "sum:counter"
+    ],
+    "recommended_action": "add",
+    "usages_in_rules": 0,
+    "usages_in_queries": 0,
+    "usages_in_dashboards": 0,
+    "kept_labels": [
+      "__name__",
+      "asserts_env",
+      "cluster",
+      "http_flavor",
+      "http_host",
+      "http_scheme",
+      "job",
+      "k8s_cluster_name",
+      "net_host_port"
+    ],
+    "total_series_after_aggregation": 1,
+    "total_series_before_aggregation": 5,
+    "raw_series_count": 5,
+    "current_series_count": 5,
+    "recommended_series_count": 1
+  },
+  {
+    "metric": "http_server_duration_milliseconds_sum",
+    "drop_labels": [
+      "http_method",
+      "http_server_name",
+      "http_status_code",
+      "http_target"
+    ],
+    "aggregations": [
+      "sum:counter"
+    ],
+    "recommended_action": "add",
+    "usages_in_rules": 0,
+    "usages_in_queries": 0,
+    "usages_in_dashboards": 0,
+    "kept_labels": [
+      "__name__",
+      "asserts_env",
+      "cluster",
+      "http_flavor",
+      "http_host",
+      "http_scheme",
+      "job",
+      "k8s_cluster_name",
+      "net_host_port"
+    ],
+    "total_series_after_aggregation": 1,
+    "total_series_before_aggregation": 5,
+    "raw_series_count": 5,
+    "current_series_count": 5,
+    "recommended_series_count": 1
+  },
+  {
+    "metric": "http_server_response_size_bytes_count",
+    "drop_labels": [
+      "http_method",
+      "http_server_name",
+      "http_status_code",
+      "http_target"
+    ],
+    "aggregations": [
+      "sum:counter"
+    ],
+    "recommended_action": "add",
+    "usages_in_rules": 0,
+    "usages_in_queries": 0,
+    "usages_in_dashboards": 0,
+    "kept_labels": [
+      "__name__",
+      "asserts_env",
+      "cluster",
+      "http_flavor",
+      "http_host",
+      "http_scheme",
+      "job",
+      "k8s_cluster_name",
+      "net_host_port"
+    ],
+    "total_series_after_aggregation": 1,
+    "total_series_before_aggregation": 5,
+    "raw_series_count": 5,
+    "current_series_count": 5,
+    "recommended_series_count": 1
+  },
+  {
+    "metric": "http_server_response_size_bytes_sum",
+    "drop_labels": [
+      "http_method",
+      "http_server_name",
+      "http_status_code",
+      "http_target"
+    ],
+    "aggregations": [
+      "sum:counter"
+    ],
+    "recommended_action": "add",
+    "usages_in_rules": 0,
+    "usages_in_queries": 0,
+    "usages_in_dashboards": 0,
+    "kept_labels": [
+      "__name__",
+      "asserts_env",
+      "cluster",
+      "http_flavor",
+      "http_host",
+      "http_scheme",
+      "job",
+      "k8s_cluster_name",
+      "net_host_port"
+    ],
+    "total_series_after_aggregation": 1,
+    "total_series_before_aggregation": 5,
+    "raw_series_count": 5,
+    "current_series_count": 5,
+    "recommended_series_count": 1
+  },
+  {
+    "metric": "kubelet_pod_worker_duration_seconds_count",
+    "drop_labels": [
+      "node",
+      "operation_type"
+    ],
+    "aggregations": [
+      "sum:counter"
+    ],
+    "recommended_action": "add",
+    "usages_in_rules": 0,
+    "usages_in_queries": 0,
+    "usages_in_dashboards": 2,
+    "kept_labels": [
+      "__name__",
+      "asserts_env",
+      "asserts_site",
+      "cluster",
+      "instance",
+      "job",
+      "k8s_cluster_name",
+      "namespace",
+      "service",
+      "source"
+    ],
+    "total_series_after_aggregation": 3,
+    "total_series_before_aggregation": 7,
+    "raw_series_count": 7,
+    "current_series_count": 7,
+    "recommended_series_count": 3
+  },
+  {
+    "metric": "aws_kafka_client_connection_count_average",
+    "drop_labels": [
+      "dimension_Broker_ID",
+      "dimension_Client_Authentication"
+    ],
+    "aggregations": [
+      "count",
+      "sum",
+      "sum:counter"
+    ],
+    "recommended_action": "add",
+    "usages_in_rules": 0,
+    "usages_in_queries": 0,
+    "usages_in_dashboards": 1,
+    "kept_labels": [
+      "__name__",
+      "account_id",
+      "dimension_Cluster_Name",
+      "job",
+      "name",
+      "region",
+      "scrape_job",
+      "tag_Owner"
+    ],
+    "total_series_after_aggregation": 3,
+    "total_series_before_aggregation": 6,
+    "raw_series_count": 6,
+    "current_series_count": 6,
+    "recommended_series_count": 3
+  },
+  {
+    "metric": "gen_ai_client_operation_duration_seconds_sum",
+    "drop_labels": [
+      "error_category",
+      "error_type",
+      "gen_ai_provider_name",
+      "gen_ai_request_model"
+    ],
+    "aggregations": [
+      "sum:counter"
+    ],
+    "recommended_action": "add",
+    "usages_in_rules": 0,
+    "usages_in_queries": 7,
+    "usages_in_dashboards": 0,
+    "kept_labels": [
+      "__name__",
+      "cluster",
+      "gen_ai_agent_name",
+      "gen_ai_operation_name",
+      "gen_ai_tool_name",
+      "job",
+      "k8s_cluster_name"
+    ],
+    "total_series_after_aggregation": 8,
+    "total_series_before_aggregation": 11,
+    "raw_series_count": 11,
+    "current_series_count": 11,
+    "recommended_series_count": 8
+  },
+  {
+    "metric": "gen_ai_client_token_usage_count",
+    "drop_labels": [
+      "gen_ai_request_model",
+      "gen_ai_token_type"
+    ],
+    "aggregations": [
+      "sum:counter"
+    ],
+    "recommended_action": "add",
+    "usages_in_rules": 0,
+    "usages_in_queries": 0,
+    "usages_in_dashboards": 0,
+    "kept_labels": [
+      "__name__",
+      "cluster",
+      "gen_ai_agent_name",
+      "gen_ai_operation_name",
+      "gen_ai_provider_name",
+      "job",
+      "k8s_cluster_name"
+    ],
+    "total_series_after_aggregation": 1,
+    "total_series_before_aggregation": 4,
+    "raw_series_count": 4,
+    "current_series_count": 4,
+    "recommended_series_count": 1
+  },
+  {
+    "metric": "kube_pod_container_status_last_terminated_timestamp",
+    "drop_labels": [
+      "container",
+      "namespace",
+      "pod",
+      "uid"
+    ],
+    "aggregations": [
+      "count",
+      "sum",
+      "sum:counter"
+    ],
+    "recommended_action": "add",
+    "usages_in_rules": 0,
+    "usages_in_queries": 0,
+    "usages_in_dashboards": 1,
+    "kept_labels": [
+      "__name__",
+      "asserts_env",
+      "cluster",
+      "instance",
+      "job",
+      "k8s_cluster_name",
+      "source"
+    ],
+    "total_series_after_aggregation": 3,
+    "total_series_before_aggregation": 6,
+    "raw_series_count": 6,
+    "current_series_count": 6,
+    "recommended_series_count": 3
+  },
+  {
+    "metric": "node_filesystem_mount_info",
+    "drop_labels": [
+      "device",
+      "instance",
+      "minor",
+      "mountpoint",
+      "pod"
+    ],
+    "aggregations": [
+      "count",
+      "sum",
+      "sum:counter"
+    ],
+    "recommended_action": "add",
+    "usages_in_rules": 0,
+    "usages_in_queries": 0,
+    "usages_in_dashboards": 1,
+    "kept_labels": [
+      "__name__",
+      "app",
+      "asserts_env",
+      "cluster",
+      "component",
+      "container",
+      "job",
+      "k8s_cluster_name",
+      "major",
+      "namespace",
+      "source",
+      "workload"
+    ],
+    "total_series_after_aggregation": 3,
+    "total_series_before_aggregation": 6,
+    "raw_series_count": 6,
+    "current_series_count": 6,
+    "recommended_series_count": 3
+  },
+  {
+    "metric": "node_filesystem_purgeable_bytes",
+    "drop_labels": [
+      "device",
+      "fstype",
+      "instance",
+      "mountpoint",
+      "pod"
+    ],
+    "aggregations": [
+      "count",
+      "sum",
+      "sum:counter"
+    ],
+    "recommended_action": "add",
+    "usages_in_rules": 0,
+    "usages_in_queries": 0,
+    "usages_in_dashboards": 1,
+    "kept_labels": [
+      "__name__",
+      "app",
+      "asserts_env",
+      "cluster",
+      "component",
+      "container",
+      "job",
+      "k8s_cluster_name",
+      "namespace",
+      "source",
+      "workload"
+    ],
+    "total_series_after_aggregation": 3,
+    "total_series_before_aggregation": 6,
+    "raw_series_count": 6,
+    "current_series_count": 6,
+    "recommended_series_count": 3
+  },
+  {
+    "metric": "aws_ec2_cpuutilization_average",
+    "drop_labels": [
+      "dimension_AutoScalingGroupName",
+      "dimension_InstanceId",
+      "name",
+      "tag_Owner"
+    ],
+    "aggregations": [
+      "count",
+      "sum",
+      "sum:counter"
+    ],
+    "recommended_action": "add",
+    "usages_in_rules": 0,
+    "usages_in_queries": 15,
+    "usages_in_dashboards": 1,
+    "kept_labels": [
+      "__name__",
+      "account_id",
+      "job",
+      "region",
+      "scrape_job"
+    ],
+    "total_series_after_aggregation": 3,
+    "total_series_before_aggregation": 5,
+    "raw_series_count": 5,
+    "current_series_count": 5,
+    "recommended_series_count": 3
+  },
+  {
+    "metric": "aws_ec2_cpuutilization_maximum",
+    "drop_labels": [
+      "dimension_AutoScalingGroupName",
+      "dimension_InstanceId",
+      "name",
+      "tag_Owner"
+    ],
+    "aggregations": [
+      "count",
+      "sum",
+      "sum:counter"
+    ],
+    "recommended_action": "add",
+    "usages_in_rules": 0,
+    "usages_in_queries": 15,
+    "usages_in_dashboards": 1,
+    "kept_labels": [
+      "__name__",
+      "account_id",
+      "job",
+      "region",
+      "scrape_job"
+    ],
+    "total_series_after_aggregation": 3,
+    "total_series_before_aggregation": 5,
+    "raw_series_count": 5,
+    "current_series_count": 5,
+    "recommended_series_count": 3
+  },
+  {
+    "metric": "aws_ec2_ebsbyte_balance_percent_average",
+    "drop_labels": [
+      "dimension_AutoScalingGroupName",
+      "dimension_InstanceId",
+      "name",
+      "tag_Owner"
+    ],
+    "aggregations": [
+      "count",
+      "sum",
+      "sum:counter"
+    ],
+    "recommended_action": "add",
+    "usages_in_rules": 0,
+    "usages_in_queries": 0,
+    "usages_in_dashboards": 1,
+    "kept_labels": [
+      "__name__",
+      "account_id",
+      "job",
+      "region",
+      "scrape_job"
+    ],
+    "total_series_after_aggregation": 3,
+    "total_series_before_aggregation": 5,
+    "raw_series_count": 5,
+    "current_series_count": 5,
+    "recommended_series_count": 3
+  },
+  {
+    "metric": "aws_ec2_ebsiobalance_percent_average",
+    "drop_labels": [
+      "dimension_AutoScalingGroupName",
+      "dimension_InstanceId",
+      "name",
+      "tag_Owner"
+    ],
+    "aggregations": [
+      "count",
+      "sum",
+      "sum:counter"
+    ],
+    "recommended_action": "add",
+    "usages_in_rules": 0,
+    "usages_in_queries": 0,
+    "usages_in_dashboards": 1,
+    "kept_labels": [
+      "__name__",
+      "account_id",
+      "job",
+      "region",
+      "scrape_job"
+    ],
+    "total_series_after_aggregation": 3,
+    "total_series_before_aggregation": 5,
+    "raw_series_count": 5,
+    "current_series_count": 5,
+    "recommended_series_count": 3
+  },
+  {
+    "metric": "aws_ec2_ebsread_bytes_sum",
+    "drop_labels": [
+      "dimension_AutoScalingGroupName",
+      "dimension_InstanceId",
+      "name",
+      "tag_Owner"
+    ],
+    "aggregations": [
+      "count",
+      "sum",
+      "sum:counter"
+    ],
+    "recommended_action": "add",
+    "usages_in_rules": 0,
+    "usages_in_queries": 0,
+    "usages_in_dashboards": 1,
+    "kept_labels": [
+      "__name__",
+      "account_id",
+      "job",
+      "region",
+      "scrape_job"
+    ],
+    "total_series_after_aggregation": 3,
+    "total_series_before_aggregation": 5,
+    "raw_series_count": 5,
+    "current_series_count": 5,
+    "recommended_series_count": 3
+  },
+  {
+    "metric": "aws_ec2_ebsread_ops_sum",
+    "drop_labels": [
+      "dimension_AutoScalingGroupName",
+      "dimension_InstanceId",
+      "name",
+      "tag_Owner"
+    ],
+    "aggregations": [
+      "count",
+      "sum",
+      "sum:counter"
+    ],
+    "recommended_action": "add",
+    "usages_in_rules": 0,
+    "usages_in_queries": 0,
+    "usages_in_dashboards": 1,
+    "kept_labels": [
+      "__name__",
+      "account_id",
+      "job",
+      "region",
+      "scrape_job"
+    ],
+    "total_series_after_aggregation": 3,
+    "total_series_before_aggregation": 5,
+    "raw_series_count": 5,
+    "current_series_count": 5,
+    "recommended_series_count": 3
+  },
+  {
+    "metric": "aws_ec2_ebswrite_bytes_sum",
+    "drop_labels": [
+      "dimension_AutoScalingGroupName",
+      "dimension_InstanceId",
+      "name",
+      "tag_Owner"
+    ],
+    "aggregations": [
+      "count",
+      "sum",
+      "sum:counter"
+    ],
+    "recommended_action": "add",
+    "usages_in_rules": 0,
+    "usages_in_queries": 0,
+    "usages_in_dashboards": 1,
+    "kept_labels": [
+      "__name__",
+      "account_id",
+      "job",
+      "region",
+      "scrape_job"
+    ],
+    "total_series_after_aggregation": 3,
+    "total_series_before_aggregation": 5,
+    "raw_series_count": 5,
+    "current_series_count": 5,
+    "recommended_series_count": 3
+  },
+  {
+    "metric": "aws_ec2_ebswrite_ops_sum",
+    "drop_labels": [
+      "dimension_AutoScalingGroupName",
+      "dimension_InstanceId",
+      "name",
+      "tag_Owner"
+    ],
+    "aggregations": [
+      "count",
+      "sum",
+      "sum:counter"
+    ],
+    "recommended_action": "add",
+    "usages_in_rules": 0,
+    "usages_in_queries": 0,
+    "usages_in_dashboards": 1,
+    "kept_labels": [
+      "__name__",
+      "account_id",
+      "job",
+      "region",
+      "scrape_job"
+    ],
+    "total_series_after_aggregation": 3,
+    "total_series_before_aggregation": 5,
+    "raw_series_count": 5,
+    "current_series_count": 5,
+    "recommended_series_count": 3
+  },
+  {
+    "metric": "aws_ec2_network_in_average",
+    "drop_labels": [
+      "dimension_AutoScalingGroupName",
+      "dimension_InstanceId",
+      "name",
+      "tag_Owner"
+    ],
+    "aggregations": [
+      "count",
+      "sum",
+      "sum:counter"
+    ],
+    "recommended_action": "add",
+    "usages_in_rules": 0,
+    "usages_in_queries": 15,
+    "usages_in_dashboards": 1,
+    "kept_labels": [
+      "__name__",
+      "account_id",
+      "job",
+      "region",
+      "scrape_job"
+    ],
+    "total_series_after_aggregation": 3,
+    "total_series_before_aggregation": 5,
+    "raw_series_count": 5,
+    "current_series_count": 5,
+    "recommended_series_count": 3
+  },
+  {
+    "metric": "aws_ec2_network_in_sum",
+    "drop_labels": [
+      "dimension_AutoScalingGroupName",
+      "dimension_InstanceId",
+      "name",
+      "tag_Owner"
+    ],
+    "aggregations": [
+      "count",
+      "sum",
+      "sum:counter"
+    ],
+    "recommended_action": "add",
+    "usages_in_rules": 0,
+    "usages_in_queries": 15,
+    "usages_in_dashboards": 1,
+    "kept_labels": [
+      "__name__",
+      "account_id",
+      "job",
+      "region",
+      "scrape_job"
+    ],
+    "total_series_after_aggregation": 3,
+    "total_series_before_aggregation": 5,
+    "raw_series_count": 5,
+    "current_series_count": 5,
+    "recommended_series_count": 3
+  },
+  {
+    "metric": "aws_ec2_network_out_average",
+    "drop_labels": [
+      "dimension_AutoScalingGroupName",
+      "dimension_InstanceId",
+      "name",
+      "tag_Owner"
+    ],
+    "aggregations": [
+      "count",
+      "sum",
+      "sum:counter"
+    ],
+    "recommended_action": "add",
+    "usages_in_rules": 0,
+    "usages_in_queries": 15,
+    "usages_in_dashboards": 1,
+    "kept_labels": [
+      "__name__",
+      "account_id",
+      "job",
+      "region",
+      "scrape_job"
+    ],
+    "total_series_after_aggregation": 3,
+    "total_series_before_aggregation": 5,
+    "raw_series_count": 5,
+    "current_series_count": 5,
+    "recommended_series_count": 3
+  },
+  {
+    "metric": "aws_ec2_network_out_sum",
+    "drop_labels": [
+      "dimension_AutoScalingGroupName",
+      "dimension_InstanceId",
+      "name",
+      "tag_Owner"
+    ],
+    "aggregations": [
+      "count",
+      "sum",
+      "sum:counter"
+    ],
+    "recommended_action": "add",
+    "usages_in_rules": 0,
+    "usages_in_queries": 15,
+    "usages_in_dashboards": 1,
+    "kept_labels": [
+      "__name__",
+      "account_id",
+      "job",
+      "region",
+      "scrape_job"
+    ],
+    "total_series_after_aggregation": 3,
+    "total_series_before_aggregation": 5,
+    "raw_series_count": 5,
+    "current_series_count": 5,
+    "recommended_series_count": 3
+  },
+  {
+    "metric": "aws_ec2_network_packets_in_sum",
+    "drop_labels": [
+      "dimension_AutoScalingGroupName",
+      "dimension_InstanceId",
+      "name",
+      "tag_Owner"
+    ],
+    "aggregations": [
+      "count",
+      "sum",
+      "sum:counter"
+    ],
+    "recommended_action": "add",
+    "usages_in_rules": 0,
+    "usages_in_queries": 15,
+    "usages_in_dashboards": 1,
+    "kept_labels": [
+      "__name__",
+      "account_id",
+      "job",
+      "region",
+      "scrape_job"
+    ],
+    "total_series_after_aggregation": 3,
+    "total_series_before_aggregation": 5,
+    "raw_series_count": 5,
+    "current_series_count": 5,
+    "recommended_series_count": 3
+  },
+  {
+    "metric": "aws_ec2_network_packets_out_sum",
+    "drop_labels": [
+      "dimension_AutoScalingGroupName",
+      "dimension_InstanceId",
+      "name",
+      "tag_Owner"
+    ],
+    "aggregations": [
+      "count",
+      "sum",
+      "sum:counter"
+    ],
+    "recommended_action": "add",
+    "usages_in_rules": 0,
+    "usages_in_queries": 15,
+    "usages_in_dashboards": 1,
+    "kept_labels": [
+      "__name__",
+      "account_id",
+      "job",
+      "region",
+      "scrape_job"
+    ],
+    "total_series_after_aggregation": 3,
+    "total_series_before_aggregation": 5,
+    "raw_series_count": 5,
+    "current_series_count": 5,
+    "recommended_series_count": 3
+  },
+  {
+    "metric": "aws_ec2_status_check_failed_instance_sum",
+    "drop_labels": [
+      "dimension_AutoScalingGroupName",
+      "dimension_InstanceId",
+      "name",
+      "tag_Owner"
+    ],
+    "aggregations": [
+      "count",
+      "sum",
+      "sum:counter"
+    ],
+    "recommended_action": "add",
+    "usages_in_rules": 0,
+    "usages_in_queries": 15,
+    "usages_in_dashboards": 1,
+    "kept_labels": [
+      "__name__",
+      "account_id",
+      "job",
+      "region",
+      "scrape_job"
+    ],
+    "total_series_after_aggregation": 3,
+    "total_series_before_aggregation": 5,
+    "raw_series_count": 5,
+    "current_series_count": 5,
+    "recommended_series_count": 3
+  },
+  {
+    "metric": "aws_ec2_status_check_failed_sum",
+    "drop_labels": [
+      "dimension_AutoScalingGroupName",
+      "dimension_InstanceId",
+      "name",
+      "tag_Owner"
+    ],
+    "aggregations": [
+      "count",
+      "sum",
+      "sum:counter"
+    ],
+    "recommended_action": "add",
+    "usages_in_rules": 0,
+    "usages_in_queries": 15,
+    "usages_in_dashboards": 1,
+    "kept_labels": [
+      "__name__",
+      "account_id",
+      "job",
+      "region",
+      "scrape_job"
+    ],
+    "total_series_after_aggregation": 3,
+    "total_series_before_aggregation": 5,
+    "raw_series_count": 5,
+    "current_series_count": 5,
+    "recommended_series_count": 3
+  },
+  {
+    "metric": "aws_ec2_status_check_failed_system_sum",
+    "drop_labels": [
+      "dimension_AutoScalingGroupName",
+      "dimension_InstanceId",
+      "name",
+      "tag_Owner"
+    ],
+    "aggregations": [
+      "count",
+      "sum",
+      "sum:counter"
+    ],
+    "recommended_action": "add",
+    "usages_in_rules": 0,
+    "usages_in_queries": 15,
+    "usages_in_dashboards": 1,
+    "kept_labels": [
+      "__name__",
+      "account_id",
+      "job",
+      "region",
+      "scrape_job"
+    ],
+    "total_series_after_aggregation": 3,
+    "total_series_before_aggregation": 5,
+    "raw_series_count": 5,
+    "current_series_count": 5,
+    "recommended_series_count": 3
+  },
+  {
+    "metric": "http_server_request_size_bytes_count",
+    "drop_labels": [
+      "http_status_code"
+    ],
+    "aggregations": [
+      "sum:counter"
+    ],
+    "recommended_action": "add",
+    "usages_in_rules": 0,
+    "usages_in_queries": 0,
+    "usages_in_dashboards": 0,
+    "kept_labels": [
+      "__name__",
+      "asserts_env",
+      "cluster",
+      "http_flavor",
+      "http_host",
+      "http_method",
+      "http_scheme",
+      "http_server_name",
+      "http_target",
+      "job",
+      "k8s_cluster_name",
+      "net_host_port"
+    ],
+    "total_series_after_aggregation": 1,
+    "total_series_before_aggregation": 3,
+    "raw_series_count": 3,
+    "current_series_count": 3,
+    "recommended_series_count": 1
+  },
+  {
+    "metric": "http_server_request_size_bytes_sum",
+    "drop_labels": [
+      "http_status_code"
+    ],
+    "aggregations": [
+      "sum:counter"
+    ],
+    "recommended_action": "add",
+    "usages_in_rules": 0,
+    "usages_in_queries": 0,
+    "usages_in_dashboards": 0,
+    "kept_labels": [
+      "__name__",
+      "asserts_env",
+      "cluster",
+      "http_flavor",
+      "http_host",
+      "http_method",
+      "http_scheme",
+      "http_server_name",
+      "http_target",
+      "job",
+      "k8s_cluster_name",
+      "net_host_port"
+    ],
+    "total_series_after_aggregation": 1,
+    "total_series_before_aggregation": 3,
+    "raw_series_count": 3,
+    "current_series_count": 3,
+    "recommended_series_count": 1
+  },
+  {
+    "metric": "kafka_producer_byte_total",
+    "drop_labels": [
+      "client_id",
+      "instance",
+      "job",
+      "topic"
+    ],
+    "aggregations": [
+      "sum:counter"
+    ],
+    "recommended_action": "add",
+    "usages_in_rules": 0,
+    "usages_in_queries": 0,
+    "usages_in_dashboards": 0,
+    "kept_labels": [
+      "__name__",
+      "asserts_env",
+      "asserts_source",
+      "cluster",
+      "k8s_cluster_name"
+    ],
+    "total_series_after_aggregation": 1,
+    "total_series_before_aggregation": 3,
+    "raw_series_count": 3,
+    "current_series_count": 3,
+    "recommended_series_count": 1
+  },
+  {
+    "metric": "kube_pod_init_container_status_restarts_total",
+    "drop_labels": [
+      "pod",
+      "uid"
+    ],
+    "aggregations": [
+      "sum:counter"
+    ],
+    "recommended_action": "add",
+    "usages_in_rules": 0,
+    "usages_in_queries": 0,
+    "usages_in_dashboards": 1,
+    "kept_labels": [
+      "__name__",
+      "asserts_env",
+      "cluster",
+      "container",
+      "instance",
+      "job",
+      "k8s_cluster_name",
+      "namespace",
+      "source"
+    ],
+    "total_series_after_aggregation": 1,
+    "total_series_before_aggregation": 3,
+    "raw_series_count": 3,
+    "current_series_count": 3,
+    "recommended_series_count": 1
+  },
+  {
+    "metric": "rpc_client_duration_milliseconds_sum",
+    "drop_labels": [
+      "network_type",
+      "rpc_grpc_status_code"
+    ],
+    "aggregations": [
+      "sum:counter"
+    ],
+    "recommended_action": "add",
+    "usages_in_rules": 0,
+    "usages_in_queries": 0,
+    "usages_in_dashboards": 0,
+    "kept_labels": [
+      "__name__",
+      "asserts_env",
+      "asserts_metric_latency",
+      "asserts_request_context",
+      "asserts_request_type",
+      "asserts_source",
+      "cluster",
+      "instance",
+      "job",
+      "k8s_cluster_name",
+      "rpc_method",
+      "rpc_service",
+      "rpc_system",
+      "server_address",
+      "server_port"
+    ],
+    "total_series_after_aggregation": 1,
+    "total_series_before_aggregation": 3,
+    "raw_series_count": 3,
+    "current_series_count": 3,
+    "recommended_series_count": 1
+  },
+  {
+    "metric": "asserts:node:node_num_cpu:sum",
+    "drop_labels": [
+      "node"
+    ],
+    "aggregations": [
+      "count",
+      "sum"
+    ],
+    "recommended_action": "add",
+    "usages_in_rules": 0,
+    "usages_in_queries": 0,
+    "usages_in_dashboards": 1,
+    "kept_labels": [
+      "__name__",
+      "asserts_env",
+      "cluster"
+    ],
+    "total_series_after_aggregation": 2,
+    "total_series_before_aggregation": 3,
+    "raw_series_count": 3,
+    "current_series_count": 3,
+    "recommended_series_count": 2
+  },
+  {
+    "metric": "aws_kafka_connection_count_average",
+    "drop_labels": [
+      "dimension_Broker_ID"
+    ],
+    "aggregations": [
+      "sum"
+    ],
+    "recommended_action": "add",
+    "usages_in_rules": 0,
+    "usages_in_queries": 8,
+    "usages_in_dashboards": 1,
+    "kept_labels": [
+      "__name__",
+      "account_id",
+      "dimension_Cluster_Name",
+      "job",
+      "name",
+      "region",
+      "scrape_job",
+      "tag_Owner"
+    ],
+    "total_series_after_aggregation": 1,
+    "total_series_before_aggregation": 2,
+    "raw_series_count": 2,
+    "current_series_count": 2,
+    "recommended_series_count": 1
+  },
+  {
+    "metric": "aws_kafka_estimated_max_time_lag_average",
+    "drop_labels": [
+      "dimension_Consumer_Group",
+      "dimension_Topic"
+    ],
+    "aggregations": [
+      "count",
+      "sum",
+      "sum:counter"
+    ],
+    "recommended_action": "add",
+    "usages_in_rules": 0,
+    "usages_in_queries": 0,
+    "usages_in_dashboards": 1,
+    "kept_labels": [
+      "__name__",
+      "account_id",
+      "dimension_Cluster_Name",
+      "job",
+      "name",
+      "region",
+      "scrape_job",
+      "tag_Owner"
+    ],
+    "total_series_after_aggregation": 3,
+    "total_series_before_aggregation": 4,
+    "raw_series_count": 4,
+    "current_series_count": 4,
+    "recommended_series_count": 3
+  },
+  {
+    "metric": "aws_kafka_leader_count_average",
+    "drop_labels": [
+      "dimension_Broker_ID"
+    ],
+    "aggregations": [
+      "sum"
+    ],
+    "recommended_action": "add",
+    "usages_in_rules": 0,
+    "usages_in_queries": 8,
+    "usages_in_dashboards": 1,
+    "kept_labels": [
+      "__name__",
+      "account_id",
+      "dimension_Cluster_Name",
+      "job",
+      "name",
+      "region",
+      "scrape_job",
+      "tag_Owner"
+    ],
+    "total_series_after_aggregation": 1,
+    "total_series_before_aggregation": 2,
+    "raw_series_count": 2,
+    "current_series_count": 2,
+    "recommended_series_count": 1
+  },
+  {
+    "metric": "aws_kafka_max_offset_lag_average",
+    "drop_labels": [
+      "dimension_Consumer_Group",
+      "dimension_Topic"
+    ],
+    "aggregations": [
+      "count",
+      "sum",
+      "sum:counter"
+    ],
+    "recommended_action": "add",
+    "usages_in_rules": 0,
+    "usages_in_queries": 0,
+    "usages_in_dashboards": 1,
+    "kept_labels": [
+      "__name__",
+      "account_id",
+      "dimension_Cluster_Name",
+      "job",
+      "name",
+      "region",
+      "scrape_job",
+      "tag_Owner"
+    ],
+    "total_series_after_aggregation": 3,
+    "total_series_before_aggregation": 4,
+    "raw_series_count": 4,
+    "current_series_count": 4,
+    "recommended_series_count": 3
+  },
+  {
+    "metric": "aws_kafka_sum_offset_lag_average",
+    "drop_labels": [
+      "dimension_Consumer_Group",
+      "dimension_Topic"
+    ],
+    "aggregations": [
+      "count",
+      "sum",
+      "sum:counter"
+    ],
+    "recommended_action": "add",
+    "usages_in_rules": 0,
+    "usages_in_queries": 0,
+    "usages_in_dashboards": 1,
+    "kept_labels": [
+      "__name__",
+      "account_id",
+      "dimension_Cluster_Name",
+      "job",
+      "name",
+      "region",
+      "scrape_job",
+      "tag_Owner"
+    ],
+    "total_series_after_aggregation": 3,
+    "total_series_before_aggregation": 4,
+    "raw_series_count": 4,
+    "current_series_count": 4,
+    "recommended_series_count": 3
+  },
+  {
+    "metric": "aws_kafka_zoo_keeper_request_latency_ms_mean_average",
+    "drop_labels": [
+      "dimension_Broker_ID"
+    ],
+    "aggregations": [
+      "count",
+      "sum"
+    ],
+    "recommended_action": "add",
+    "usages_in_rules": 0,
+    "usages_in_queries": 16,
+    "usages_in_dashboards": 1,
+    "kept_labels": [
+      "__name__",
+      "account_id",
+      "dimension_Cluster_Name",
+      "job",
+      "name",
+      "region",
+      "scrape_job",
+      "tag_Owner"
+    ],
+    "total_series_after_aggregation": 2,
+    "total_series_before_aggregation": 3,
+    "raw_series_count": 3,
+    "current_series_count": 3,
+    "recommended_series_count": 2
+  },
+  {
+    "metric": "aws_kafka_zoo_keeper_session_state_average",
+    "drop_labels": [
+      "dimension_Broker_ID"
+    ],
+    "aggregations": [
+      "count",
+      "sum"
+    ],
+    "recommended_action": "add",
+    "usages_in_rules": 0,
+    "usages_in_queries": 16,
+    "usages_in_dashboards": 1,
+    "kept_labels": [
+      "__name__",
+      "account_id",
+      "dimension_Cluster_Name",
+      "job",
+      "name",
+      "region",
+      "scrape_job",
+      "tag_Owner"
+    ],
+    "total_series_after_aggregation": 2,
+    "total_series_before_aggregation": 3,
+    "raw_series_count": 3,
+    "current_series_count": 3,
+    "recommended_series_count": 2
+  },
+  {
+    "metric": "gen_ai_client_tool_calls_per_operation_count_count",
+    "drop_labels": [
+      "gen_ai_request_model"
+    ],
+    "aggregations": [
+      "sum:counter"
+    ],
+    "recommended_action": "add",
+    "usages_in_rules": 0,
+    "usages_in_queries": 0,
+    "usages_in_dashboards": 0,
+    "kept_labels": [
+      "__name__",
+      "cluster",
+      "gen_ai_agent_name",
+      "gen_ai_provider_name",
+      "job",
+      "k8s_cluster_name"
+    ],
+    "total_series_after_aggregation": 1,
+    "total_series_before_aggregation": 2,
+    "raw_series_count": 2,
+    "current_series_count": 2,
+    "recommended_series_count": 1
+  },
+  {
+    "metric": "gen_ai_client_tool_calls_per_operation_count_sum",
+    "drop_labels": [
+      "gen_ai_request_model"
+    ],
+    "aggregations": [
+      "sum:counter"
+    ],
+    "recommended_action": "add",
+    "usages_in_rules": 0,
+    "usages_in_queries": 0,
+    "usages_in_dashboards": 0,
+    "kept_labels": [
+      "__name__",
+      "cluster",
+      "gen_ai_agent_name",
+      "gen_ai_provider_name",
+      "job",
+      "k8s_cluster_name"
+    ],
+    "total_series_after_aggregation": 1,
+    "total_series_before_aggregation": 2,
+    "raw_series_count": 2,
+    "current_series_count": 2,
+    "recommended_series_count": 1
+  },
+  {
+    "metric": "gen_ai_server_time_to_first_token_seconds_count",
+    "drop_labels": [
+      "gen_ai_request_model",
+      "gen_ai_response_model"
+    ],
+    "aggregations": [
+      "sum:counter"
+    ],
+    "recommended_action": "add",
+    "usages_in_rules": 0,
+    "usages_in_queries": 0,
+    "usages_in_dashboards": 0,
+    "kept_labels": [
+      "__name__",
+      "cluster",
+      "gen_ai_operation_name",
+      "gen_ai_provider_name",
+      "job",
+      "k8s_cluster_name",
+      "server_address",
+      "server_port"
+    ],
+    "total_series_after_aggregation": 1,
+    "total_series_before_aggregation": 2,
+    "raw_series_count": 2,
+    "current_series_count": 2,
+    "recommended_series_count": 1
+  },
+  {
+    "metric": "gen_ai_server_time_to_first_token_seconds_sum",
+    "drop_labels": [
+      "gen_ai_request_model",
+      "gen_ai_response_model"
+    ],
+    "aggregations": [
+      "sum:counter"
+    ],
+    "recommended_action": "add",
+    "usages_in_rules": 0,
+    "usages_in_queries": 0,
+    "usages_in_dashboards": 0,
+    "kept_labels": [
+      "__name__",
+      "cluster",
+      "gen_ai_operation_name",
+      "gen_ai_provider_name",
+      "job",
+      "k8s_cluster_name",
+      "server_address",
+      "server_port"
+    ],
+    "total_series_after_aggregation": 1,
+    "total_series_before_aggregation": 2,
+    "raw_series_count": 2,
+    "current_series_count": 2,
+    "recommended_series_count": 1
+  },
+  {
+    "metric": "http_client_duration_milliseconds_count",
+    "drop_labels": [
+      "http_method",
+      "http_scheme"
+    ],
+    "aggregations": [
+      "sum:counter"
+    ],
+    "recommended_action": "add",
+    "usages_in_rules": 0,
+    "usages_in_queries": 0,
+    "usages_in_dashboards": 0,
+    "kept_labels": [
+      "__name__",
+      "asserts_env",
+      "cluster",
+      "http_status_code",
+      "job",
+      "k8s_cluster_name"
+    ],
+    "total_series_after_aggregation": 1,
+    "total_series_before_aggregation": 2,
+    "raw_series_count": 2,
+    "current_series_count": 2,
+    "recommended_series_count": 1
+  },
+  {
+    "metric": "http_client_duration_milliseconds_sum",
+    "drop_labels": [
+      "http_method",
+      "http_scheme"
+    ],
+    "aggregations": [
+      "sum:counter"
+    ],
+    "recommended_action": "add",
+    "usages_in_rules": 0,
+    "usages_in_queries": 0,
+    "usages_in_dashboards": 0,
+    "kept_labels": [
+      "__name__",
+      "asserts_env",
+      "cluster",
+      "http_status_code",
+      "job",
+      "k8s_cluster_name"
+    ],
+    "total_series_after_aggregation": 1,
+    "total_series_before_aggregation": 2,
+    "raw_series_count": 2,
+    "current_series_count": 2,
+    "recommended_series_count": 1
+  },
+  {
+    "metric": "kafka_producer_batch_split_total",
+    "drop_labels": [
+      "client_id",
+      "instance",
+      "job"
+    ],
+    "aggregations": [
+      "sum:counter"
+    ],
+    "recommended_action": "add",
+    "usages_in_rules": 0,
+    "usages_in_queries": 0,
+    "usages_in_dashboards": 0,
+    "kept_labels": [
+      "__name__",
+      "asserts_env",
+      "asserts_source",
+      "cluster",
+      "k8s_cluster_name"
+    ],
+    "total_series_after_aggregation": 1,
+    "total_series_before_aggregation": 2,
+    "raw_series_count": 2,
+    "current_series_count": 2,
+    "recommended_series_count": 1
+  },
+  {
+    "metric": "kafka_producer_buffer_exhausted_total",
+    "drop_labels": [
+      "client_id",
+      "instance",
+      "job"
+    ],
+    "aggregations": [
+      "sum:counter"
+    ],
+    "recommended_action": "add",
+    "usages_in_rules": 0,
+    "usages_in_queries": 0,
+    "usages_in_dashboards": 0,
+    "kept_labels": [
+      "__name__",
+      "asserts_env",
+      "asserts_source",
+      "cluster",
+      "k8s_cluster_name"
+    ],
+    "total_series_after_aggregation": 1,
+    "total_series_before_aggregation": 2,
+    "raw_series_count": 2,
+    "current_series_count": 2,
+    "recommended_series_count": 1
+  },
+  {
+    "metric": "kafka_producer_bufferpool_wait_time_ns_total",
+    "drop_labels": [
+      "client_id",
+      "instance",
+      "job"
+    ],
+    "aggregations": [
+      "sum:counter"
+    ],
+    "recommended_action": "add",
+    "usages_in_rules": 0,
+    "usages_in_queries": 0,
+    "usages_in_dashboards": 0,
+    "kept_labels": [
+      "__name__",
+      "asserts_env",
+      "asserts_source",
+      "cluster",
+      "k8s_cluster_name"
+    ],
+    "total_series_after_aggregation": 1,
+    "total_series_before_aggregation": 2,
+    "raw_series_count": 2,
+    "current_series_count": 2,
+    "recommended_series_count": 1
+  },
+  {
+    "metric": "kafka_producer_bufferpool_wait_time_total",
+    "drop_labels": [
+      "client_id",
+      "instance",
+      "job"
+    ],
+    "aggregations": [
+      "sum:counter"
+    ],
+    "recommended_action": "add",
+    "usages_in_rules": 0,
+    "usages_in_queries": 0,
+    "usages_in_dashboards": 0,
+    "kept_labels": [
+      "__name__",
+      "asserts_env",
+      "asserts_source",
+      "cluster",
+      "k8s_cluster_name"
+    ],
+    "total_series_after_aggregation": 1,
+    "total_series_before_aggregation": 2,
+    "raw_series_count": 2,
+    "current_series_count": 2,
+    "recommended_series_count": 1
+  },
+  {
+    "metric": "kafka_producer_connection_close_total",
+    "drop_labels": [
+      "client_id",
+      "instance",
+      "job"
+    ],
+    "aggregations": [
+      "sum:counter"
+    ],
+    "recommended_action": "add",
+    "usages_in_rules": 0,
+    "usages_in_queries": 0,
+    "usages_in_dashboards": 0,
+    "kept_labels": [
+      "__name__",
+      "asserts_env",
+      "asserts_source",
+      "cluster",
+      "k8s_cluster_name"
+    ],
+    "total_series_after_aggregation": 1,
+    "total_series_before_aggregation": 2,
+    "raw_series_count": 2,
+    "current_series_count": 2,
+    "recommended_series_count": 1
+  },
+  {
+    "metric": "kafka_producer_connection_creation_total",
+    "drop_labels": [
+      "client_id",
+      "instance",
+      "job"
+    ],
+    "aggregations": [
+      "sum:counter"
+    ],
+    "recommended_action": "add",
+    "usages_in_rules": 0,
+    "usages_in_queries": 0,
+    "usages_in_dashboards": 0,
+    "kept_labels": [
+      "__name__",
+      "asserts_env",
+      "asserts_source",
+      "cluster",
+      "k8s_cluster_name"
+    ],
+    "total_series_after_aggregation": 1,
+    "total_series_before_aggregation": 2,
+    "raw_series_count": 2,
+    "current_series_count": 2,
+    "recommended_series_count": 1
+  },
+  {
+    "metric": "kafka_producer_failed_authentication_total",
+    "drop_labels": [
+      "client_id",
+      "instance",
+      "job"
+    ],
+    "aggregations": [
+      "sum:counter"
+    ],
+    "recommended_action": "add",
+    "usages_in_rules": 0,
+    "usages_in_queries": 0,
+    "usages_in_dashboards": 0,
+    "kept_labels": [
+      "__name__",
+      "asserts_env",
+      "asserts_source",
+      "cluster",
+      "k8s_cluster_name"
+    ],
+    "total_series_after_aggregation": 1,
+    "total_series_before_aggregation": 2,
+    "raw_series_count": 2,
+    "current_series_count": 2,
+    "recommended_series_count": 1
+  },
+  {
+    "metric": "kafka_producer_failed_reauthentication_total",
+    "drop_labels": [
+      "client_id",
+      "instance",
+      "job"
+    ],
+    "aggregations": [
+      "sum:counter"
+    ],
+    "recommended_action": "add",
+    "usages_in_rules": 0,
+    "usages_in_queries": 0,
+    "usages_in_dashboards": 0,
+    "kept_labels": [
+      "__name__",
+      "asserts_env",
+      "asserts_source",
+      "cluster",
+      "k8s_cluster_name"
+    ],
+    "total_series_after_aggregation": 1,
+    "total_series_before_aggregation": 2,
+    "raw_series_count": 2,
+    "current_series_count": 2,
+    "recommended_series_count": 1
+  },
+  {
+    "metric": "kafka_producer_flush_time_ns_total",
+    "drop_labels": [
+      "client_id",
+      "instance",
+      "job"
+    ],
+    "aggregations": [
+      "sum:counter"
+    ],
+    "recommended_action": "add",
+    "usages_in_rules": 0,
+    "usages_in_queries": 0,
+    "usages_in_dashboards": 0,
+    "kept_labels": [
+      "__name__",
+      "asserts_env",
+      "asserts_source",
+      "cluster",
+      "k8s_cluster_name"
+    ],
+    "total_series_after_aggregation": 1,
+    "total_series_before_aggregation": 2,
+    "raw_series_count": 2,
+    "current_series_count": 2,
+    "recommended_series_count": 1
+  },
+  {
+    "metric": "kafka_producer_io_time_ns_total",
+    "drop_labels": [
+      "client_id",
+      "instance",
+      "job"
+    ],
+    "aggregations": [
+      "sum:counter"
+    ],
+    "recommended_action": "add",
+    "usages_in_rules": 0,
+    "usages_in_queries": 0,
+    "usages_in_dashboards": 0,
+    "kept_labels": [
+      "__name__",
+      "asserts_env",
+      "asserts_source",
+      "cluster",
+      "k8s_cluster_name"
+    ],
+    "total_series_after_aggregation": 1,
+    "total_series_before_aggregation": 2,
+    "raw_series_count": 2,
+    "current_series_count": 2,
+    "recommended_series_count": 1
+  },
+  {
+    "metric": "kafka_producer_io_wait_time_ns_total",
+    "drop_labels": [
+      "client_id",
+      "instance",
+      "job"
+    ],
+    "aggregations": [
+      "sum:counter"
+    ],
+    "recommended_action": "add",
+    "usages_in_rules": 0,
+    "usages_in_queries": 0,
+    "usages_in_dashboards": 0,
+    "kept_labels": [
+      "__name__",
+      "asserts_env",
+      "asserts_source",
+      "cluster",
+      "k8s_cluster_name"
+    ],
+    "total_series_after_aggregation": 1,
+    "total_series_before_aggregation": 2,
+    "raw_series_count": 2,
+    "current_series_count": 2,
+    "recommended_series_count": 1
+  },
+  {
+    "metric": "kafka_producer_io_waittime_total",
+    "drop_labels": [
+      "client_id",
+      "instance",
+      "job"
+    ],
+    "aggregations": [
+      "sum:counter"
+    ],
+    "recommended_action": "add",
+    "usages_in_rules": 0,
+    "usages_in_queries": 0,
+    "usages_in_dashboards": 0,
+    "kept_labels": [
+      "__name__",
+      "asserts_env",
+      "asserts_source",
+      "cluster",
+      "k8s_cluster_name"
+    ],
+    "total_series_after_aggregation": 1,
+    "total_series_before_aggregation": 2,
+    "raw_series_count": 2,
+    "current_series_count": 2,
+    "recommended_series_count": 1
+  },
+  {
+    "metric": "kafka_producer_iotime_total",
+    "drop_labels": [
+      "client_id",
+      "instance",
+      "job"
+    ],
+    "aggregations": [
+      "sum:counter"
+    ],
+    "recommended_action": "add",
+    "usages_in_rules": 0,
+    "usages_in_queries": 0,
+    "usages_in_dashboards": 0,
+    "kept_labels": [
+      "__name__",
+      "asserts_env",
+      "asserts_source",
+      "cluster",
+      "k8s_cluster_name"
+    ],
+    "total_series_after_aggregation": 1,
+    "total_series_before_aggregation": 2,
+    "raw_series_count": 2,
+    "current_series_count": 2,
+    "recommended_series_count": 1
+  },
+  {
+    "metric": "kafka_producer_metadata_wait_time_ns_total",
+    "drop_labels": [
+      "client_id",
+      "instance",
+      "job"
+    ],
+    "aggregations": [
+      "sum:counter"
+    ],
+    "recommended_action": "add",
+    "usages_in_rules": 0,
+    "usages_in_queries": 0,
+    "usages_in_dashboards": 0,
+    "kept_labels": [
+      "__name__",
+      "asserts_env",
+      "asserts_source",
+      "cluster",
+      "k8s_cluster_name"
+    ],
+    "total_series_after_aggregation": 1,
+    "total_series_before_aggregation": 2,
+    "raw_series_count": 2,
+    "current_series_count": 2,
+    "recommended_series_count": 1
+  },
+  {
+    "metric": "kafka_producer_network_io_total",
+    "drop_labels": [
+      "client_id",
+      "instance",
+      "job"
+    ],
+    "aggregations": [
+      "sum:counter"
+    ],
+    "recommended_action": "add",
+    "usages_in_rules": 0,
+    "usages_in_queries": 0,
+    "usages_in_dashboards": 0,
+    "kept_labels": [
+      "__name__",
+      "asserts_env",
+      "asserts_source",
+      "cluster",
+      "k8s_cluster_name"
+    ],
+    "total_series_after_aggregation": 1,
+    "total_series_before_aggregation": 2,
+    "raw_series_count": 2,
+    "current_series_count": 2,
+    "recommended_series_count": 1
+  },
+  {
+    "metric": "kafka_producer_select_total",
+    "drop_labels": [
+      "client_id",
+      "instance",
+      "job"
+    ],
+    "aggregations": [
+      "sum:counter"
+    ],
+    "recommended_action": "add",
+    "usages_in_rules": 0,
+    "usages_in_queries": 0,
+    "usages_in_dashboards": 0,
+    "kept_labels": [
+      "__name__",
+      "asserts_env",
+      "asserts_source",
+      "cluster",
+      "k8s_cluster_name"
+    ],
+    "total_series_after_aggregation": 1,
+    "total_series_before_aggregation": 2,
+    "raw_series_count": 2,
+    "current_series_count": 2,
+    "recommended_series_count": 1
+  },
+  {
+    "metric": "kafka_producer_successful_authentication_no_reauth_total",
+    "drop_labels": [
+      "client_id",
+      "instance",
+      "job"
+    ],
+    "aggregations": [
+      "sum:counter"
+    ],
+    "recommended_action": "add",
+    "usages_in_rules": 0,
+    "usages_in_queries": 0,
+    "usages_in_dashboards": 0,
+    "kept_labels": [
+      "__name__",
+      "asserts_env",
+      "asserts_source",
+      "cluster",
+      "k8s_cluster_name"
+    ],
+    "total_series_after_aggregation": 1,
+    "total_series_before_aggregation": 2,
+    "raw_series_count": 2,
+    "current_series_count": 2,
+    "recommended_series_count": 1
+  },
+  {
+    "metric": "kafka_producer_successful_authentication_total",
+    "drop_labels": [
+      "client_id",
+      "instance",
+      "job"
+    ],
+    "aggregations": [
+      "sum:counter"
+    ],
+    "recommended_action": "add",
+    "usages_in_rules": 0,
+    "usages_in_queries": 0,
+    "usages_in_dashboards": 0,
+    "kept_labels": [
+      "__name__",
+      "asserts_env",
+      "asserts_source",
+      "cluster",
+      "k8s_cluster_name"
+    ],
+    "total_series_after_aggregation": 1,
+    "total_series_before_aggregation": 2,
+    "raw_series_count": 2,
+    "current_series_count": 2,
+    "recommended_series_count": 1
+  },
+  {
+    "metric": "kafka_producer_successful_reauthentication_total",
+    "drop_labels": [
+      "client_id",
+      "instance",
+      "job"
+    ],
+    "aggregations": [
+      "sum:counter"
+    ],
+    "recommended_action": "add",
+    "usages_in_rules": 0,
+    "usages_in_queries": 0,
+    "usages_in_dashboards": 0,
+    "kept_labels": [
+      "__name__",
+      "asserts_env",
+      "asserts_source",
+      "cluster",
+      "k8s_cluster_name"
+    ],
+    "total_series_after_aggregation": 1,
+    "total_series_before_aggregation": 2,
+    "raw_series_count": 2,
+    "current_series_count": 2,
+    "recommended_series_count": 1
+  },
+  {
+    "metric": "kafka_producer_txn_abort_time_ns_total",
+    "drop_labels": [
+      "client_id",
+      "instance",
+      "job"
+    ],
+    "aggregations": [
+      "sum:counter"
+    ],
+    "recommended_action": "add",
+    "usages_in_rules": 0,
+    "usages_in_queries": 0,
+    "usages_in_dashboards": 0,
+    "kept_labels": [
+      "__name__",
+      "asserts_env",
+      "asserts_source",
+      "cluster",
+      "k8s_cluster_name"
+    ],
+    "total_series_after_aggregation": 1,
+    "total_series_before_aggregation": 2,
+    "raw_series_count": 2,
+    "current_series_count": 2,
+    "recommended_series_count": 1
+  },
+  {
+    "metric": "kafka_producer_txn_begin_time_ns_total",
+    "drop_labels": [
+      "client_id",
+      "instance",
+      "job"
+    ],
+    "aggregations": [
+      "sum:counter"
+    ],
+    "recommended_action": "add",
+    "usages_in_rules": 0,
+    "usages_in_queries": 0,
+    "usages_in_dashboards": 0,
+    "kept_labels": [
+      "__name__",
+      "asserts_env",
+      "asserts_source",
+      "cluster",
+      "k8s_cluster_name"
+    ],
+    "total_series_after_aggregation": 1,
+    "total_series_before_aggregation": 2,
+    "raw_series_count": 2,
+    "current_series_count": 2,
+    "recommended_series_count": 1
+  },
+  {
+    "metric": "kafka_producer_txn_commit_time_ns_total",
+    "drop_labels": [
+      "client_id",
+      "instance",
+      "job"
+    ],
+    "aggregations": [
+      "sum:counter"
+    ],
+    "recommended_action": "add",
+    "usages_in_rules": 0,
+    "usages_in_queries": 0,
+    "usages_in_dashboards": 0,
+    "kept_labels": [
+      "__name__",
+      "asserts_env",
+      "asserts_source",
+      "cluster",
+      "k8s_cluster_name"
+    ],
+    "total_series_after_aggregation": 1,
+    "total_series_before_aggregation": 2,
+    "raw_series_count": 2,
+    "current_series_count": 2,
+    "recommended_series_count": 1
+  },
+  {
+    "metric": "kafka_producer_txn_init_time_ns_total",
+    "drop_labels": [
+      "client_id",
+      "instance",
+      "job"
+    ],
+    "aggregations": [
+      "sum:counter"
+    ],
+    "recommended_action": "add",
+    "usages_in_rules": 0,
+    "usages_in_queries": 0,
+    "usages_in_dashboards": 0,
+    "kept_labels": [
+      "__name__",
+      "asserts_env",
+      "asserts_source",
+      "cluster",
+      "k8s_cluster_name"
+    ],
+    "total_series_after_aggregation": 1,
+    "total_series_before_aggregation": 2,
+    "raw_series_count": 2,
+    "current_series_count": 2,
+    "recommended_series_count": 1
+  },
+  {
+    "metric": "kafka_producer_txn_send_offsets_time_ns_total",
+    "drop_labels": [
+      "client_id",
+      "instance",
+      "job"
+    ],
+    "aggregations": [
+      "sum:counter"
+    ],
+    "recommended_action": "add",
+    "usages_in_rules": 0,
+    "usages_in_queries": 0,
+    "usages_in_dashboards": 0,
+    "kept_labels": [
+      "__name__",
+      "asserts_env",
+      "asserts_source",
+      "cluster",
+      "k8s_cluster_name"
+    ],
+    "total_series_after_aggregation": 1,
+    "total_series_before_aggregation": 2,
+    "raw_series_count": 2,
+    "current_series_count": 2,
+    "recommended_series_count": 1
+  },
+  {
+    "metric": "rpc_server_duration_milliseconds_sum",
+    "drop_labels": [
+      "rpc_grpc_status_code"
+    ],
+    "aggregations": [
+      "sum:counter"
+    ],
+    "recommended_action": "add",
+    "usages_in_rules": 0,
+    "usages_in_queries": 0,
+    "usages_in_dashboards": 0,
+    "kept_labels": [
+      "__name__",
+      "asserts_env",
+      "asserts_metric_latency",
+      "asserts_request_context",
+      "asserts_request_type",
+      "asserts_source",
+      "cluster",
+      "instance",
+      "job",
+      "k8s_cluster_name",
+      "network_type",
+      "rpc_method",
+      "rpc_service",
+      "rpc_system",
+      "server_address",
+      "server_port"
+    ],
+    "total_series_after_aggregation": 1,
+    "total_series_before_aggregation": 2,
+    "raw_series_count": 2,
+    "current_series_count": 2,
+    "recommended_series_count": 1
+  },
+  {
+    "metric": "scrape_duration_seconds",
+    "drop_labels": [
+      "job"
+    ],
+    "aggregations": [
+      "count",
+      "sum",
+      "sum:counter"
+    ],
+    "recommended_action": "add",
+    "usages_in_rules": 0,
+    "usages_in_queries": 0,
+    "usages_in_dashboards": 0,
+    "kept_labels": [
+      "__name__",
+      "scrape_job"
+    ],
+    "total_series_after_aggregation": 3,
+    "total_series_before_aggregation": 4,
+    "raw_series_count": 4,
+    "current_series_count": 4,
+    "recommended_series_count": 3
+  },
+  {
+    "metric": "scrape_samples_post_metric_relabeling",
+    "drop_labels": [
+      "job"
+    ],
+    "aggregations": [
+      "count",
+      "sum",
+      "sum:counter"
+    ],
+    "recommended_action": "add",
+    "usages_in_rules": 0,
+    "usages_in_queries": 0,
+    "usages_in_dashboards": 0,
+    "kept_labels": [
+      "__name__",
+      "scrape_job"
+    ],
+    "total_series_after_aggregation": 3,
+    "total_series_before_aggregation": 4,
+    "raw_series_count": 4,
+    "current_series_count": 4,
+    "recommended_series_count": 3
+  },
+  {
+    "metric": "scrape_series_added",
+    "drop_labels": [
+      "job"
+    ],
+    "aggregations": [
+      "count",
+      "sum",
+      "sum:counter"
+    ],
+    "recommended_action": "add",
+    "usages_in_rules": 0,
+    "usages_in_queries": 0,
+    "usages_in_dashboards": 0,
+    "kept_labels": [
+      "__name__",
+      "scrape_job"
+    ],
+    "total_series_after_aggregation": 3,
+    "total_series_before_aggregation": 4,
+    "raw_series_count": 4,
+    "current_series_count": 4,
+    "recommended_series_count": 3
+  }
+]

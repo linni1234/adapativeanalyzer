@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Grafana Adaptive Analyzer</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+  </head>
+  <body>
+    <div class="release-strip">
+      <span class="pulse-dot"></span>
+      Adaptive Metrics recommendations from {{ source_file.name }}
+    </div>
+
+    <header class="site-header">
+      <a class="brand" href="{{ url_for('index') }}" aria-label="Overview">
+        <span class="brand-mark"></span>
+        <span>Grafana Adaptive Analyzer</span>
+      </a>
+      <nav class="top-nav" aria-label="Primary">
+        <a href="{{ url_for('index') }}">Overview</a>
+        <a href="#usage">Usage</a>
+        <a href="#recommendations">Recommendations</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero-band">
+        <div class="hero-grid">
+          <div class="hero-copy">
+            <span class="eyebrow">Number of active Series saved</span>
+            <h1>{{ summary.series_saved|fmt_int }}</h1>
+            <p>{{ summary.selected|fmt_int }} selected recommendations from {{ all_count|fmt_int }} total</p>
+          </div>
+
+          <form class="filter-panel" method="get" aria-label="Recommendation filters">
+            <div class="filter-grid">
+              {% for card in filter_cards %}
+                <label class="filter-card" for="{{ card.name }}">
+                  <span class="filter-label">{{ card.label }}</span>
+                  <select id="{{ card.name }}" name="{{ card.name }}">
+                    <option value="" {% if card.selected == "" %}selected{% endif %}>Any usage</option>
+                    {% for option in card.options %}
+                      <option value="{{ option.value }}" {% if card.selected == option.value|string %}selected{% endif %}>
+                        {{ option.value }} uses · {{ option.count|fmt_int }} metrics
+                      </option>
+                    {% endfor %}
+                  </select>
+                  <span class="compatible-count">{{ card.compatible|fmt_int }} compatible</span>
+                </label>
+              {% endfor %}
+            </div>
+
+            <div class="filter-tools">
+              <label class="search-field" for="search">
+                <span>Metric</span>
+                <input id="search" name="search" type="search" value="{{ search }}" placeholder="Search metric or label">
+              </label>
+              <label class="sort-field" for="sort">
+                <span>Sort</span>
+                <select id="sort" name="sort">
+                  {% for value, label in sorts.items() %}
+                    <option value="{{ value }}" {% if sort_key == value %}selected{% endif %}>{{ label }}</option>
+                  {% endfor %}
+                </select>
+              </label>
+              <label class="search-field" for="total_series">
+                <span>Total active series</span>
+                <input id="total_series" name="total_series" type="number" min="0" step="1" value="{{ total_series_value }}">
+              </label>
+              <div class="form-actions">
+                <button class="primary-button" type="submit">Apply</button>
+                <a class="secondary-button" href="{{ url_for('index', rules_usage='', dashboards_usage='', queries_usage='', total_series=total_series_value) }}">Show all</a>
+              </div>
+            </div>
+          </form>
+        </div>
+      </section>
+
+      <section class="stat-band" aria-label="Series impact">
+        <div class="stat-item">
+          <span class="stat-label">Before</span>
+          <strong>{{ summary.total_active_series|fmt_int }}</strong>
+        </div>
+        <div class="stat-item">
+          <span class="stat-label">Recommended rest</span>
+          <strong>{{ summary.remaining_active_series|fmt_int }}</strong>
+        </div>
+        <div class="stat-item">
+          <span class="stat-label">Reduction</span>
+          <strong>{{ summary.reduction_percent|fmt_percent }}</strong>
+        </div>
+        <div class="stat-item">
+          <span class="stat-label">Labels removed</span>
+          <strong>{{ summary.drop_labels|fmt_int }}</strong>
+        </div>
+      </section>
+
+      <section id="usage" class="chart-section" aria-label="Usage distribution filters">
+        <div class="section-heading">
+          <div>
+            <span class="eyebrow">Filter by usage</span>
+            <h2>Usage Distribution</h2>
+          </div>
+          <span class="section-count">Click a bar to filter</span>
+        </div>
+
+        <div class="usage-chart-grid">
+          {% for chart in usage_charts %}
+            <article class="usage-chart-card">
+              <div class="chart-card-header">
+                <div>
+                  <h3>{{ chart.label }}</h3>
+                  <span>{{ chart.total|fmt_int }} compatible recommendations</span>
+                </div>
+                <a class="chart-reset {% if chart.selected == '' %}is-active{% endif %}" href="{{ chart.clear_href }}">Any</a>
+              </div>
+
+              <div class="bar-list">
+                {% for bar in chart.bars %}
+                  <a class="usage-bar {% if bar.selected %}is-active{% endif %}" href="{{ bar.href }}">
+                    <span class="bar-meta">
+                      <span>{{ bar.value }} uses</span>
+                      <span>{{ bar.count|fmt_int }} metrics</span>
+                    </span>
+                    <span class="bar-track">
+                      <span class="bar-fill" style="width: {{ bar.width }}%"></span>
+                    </span>
+                    <span class="bar-footnote">{{ bar.series_saved|fmt_int }} active series saved</span>
+                  </a>
+                {% else %}
+                  <span class="chart-empty">No usage data for the current filters</span>
+                {% endfor %}
+              </div>
+            </article>
+          {% endfor %}
+        </div>
+      </section>
+
+      <section id="recommendations" class="recommendation-section">
+        <div class="section-heading">
+          <div>
+            <span class="eyebrow">Selected rules</span>
+            <h2>Recommendation Overview</h2>
+          </div>
+          <span class="section-count">{{ summary.selected|fmt_int }} rows</span>
+        </div>
+
+        {% if recommendations %}
+          <div class="recommendation-list">
+            {% for recommendation in recommendations %}
+              <a class="recommendation-row" href="{{ url_for('rule_detail', rule_id=recommendation.id, **query_args) }}">
+                <div class="metric-cell">
+                  <span class="metric-name">{{ recommendation.metric }}</span>
+                  <span class="chip action-chip">{{ recommendation.recommended_action|title }}</span>
+                  <div class="label-preview">
+                    {% for label in recommendation.drop_labels[:5] %}
+                      <span>{{ label }}</span>
+                    {% endfor %}
+                    {% if recommendation.drop_labels|length > 5 %}
+                      <span>+{{ recommendation.drop_labels|length - 5 }}</span>
+                    {% endif %}
+                  </div>
+                </div>
+                <div class="usage-cell" aria-label="Usage counts">
+                  <span><strong>{{ recommendation.usages_in_rules }}</strong> Rules</span>
+                  <span><strong>{{ recommendation.usages_in_dashboards }}</strong> Dashboards</span>
+                  <span><strong>{{ recommendation.usages_in_queries }}</strong> Queries</span>
+                </div>
+                <div class="series-cell">
+                  <span class="saved-number">{{ recommendation.series_saved|fmt_int }}</span>
+                  <span class="saved-label">active series saved</span>
+                  <span class="progress-track">
+                    <span class="progress-fill" style="width: {{ recommendation.reduction_percent if recommendation.reduction_percent <= 100 else 100 }}%"></span>
+                  </span>
+                </div>
+              </a>
+            {% endfor %}
+          </div>
+        {% else %}
+          <div class="empty-state">
+            <h2>No recommendations match</h2>
+            <a class="secondary-button" href="{{ url_for('index', rules_usage='', dashboards_usage='', queries_usage='', total_series=total_series_value) }}">Show all</a>
+          </div>
+        {% endif %}
+      </section>
+    </main>
+  </body>
+</html>
